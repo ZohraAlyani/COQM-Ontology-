@@ -1,0 +1,2083 @@
+<?xml version="1.0"?>
+<Ontology xmlns="http://www.w3.org/2002/07/owl#"
+     xml:base="http://www.semanticweb.org/zohraalayani/ontologies/2026/1/coqm"
+     xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+     xmlns:xml="http://www.w3.org/XML/1998/namespace"
+     xmlns:xsd="http://www.w3.org/2001/XMLSchema#"
+     xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#"
+     ontologyIRI="http://www.semanticweb.org/zohraalayani/ontologies/2026/1/coqm">
+    <Prefix name="" IRI="http://www.semanticweb.org/zohraalayani/ontologies/2026/1/coqm#"/>
+    <Prefix name="owl" IRI="http://www.w3.org/2002/07/owl#"/>
+    <Prefix name="rdf" IRI="http://www.w3.org/1999/02/22-rdf-syntax-ns#"/>
+    <Prefix name="xml" IRI="http://www.w3.org/XML/1998/namespace"/>
+    <Prefix name="xsd" IRI="http://www.w3.org/2001/XMLSchema#"/>
+    <Prefix name="rdfs" IRI="http://www.w3.org/2000/01/rdf-schema#"/>
+    <Import>http://www.loa-cnr.it/ontologies/DOLCE-Lite.owl</Import>
+    <Declaration>
+        <Class IRI="http://www.loa-cnr.it/ontologies/DOLCE-Lite.owl#abstract-quality"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="http://www.loa-cnr.it/ontologies/DOLCE-Lite.owl#accomplishment"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="http://www.loa-cnr.it/ontologies/DOLCE-Lite.owl#endurant"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="http://www.loa-cnr.it/ontologies/DOLCE-Lite.owl#event"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="http://www.loa-cnr.it/ontologies/DOLCE-Lite.owl#particular"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="http://www.loa-cnr.it/ontologies/DOLCE-Lite.owl#physical-quality"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="http://www.loa-cnr.it/ontologies/DOLCE-Lite.owl#quale"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="http://www.loa-cnr.it/ontologies/DOLCE-Lite.owl#quality"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="http://www.loa-cnr.it/ontologies/DOLCE-Lite.owl#quality-space"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="http://www.loa-cnr.it/ontologies/DOLCE-Lite.owl#state"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="http://www.loa-cnr.it/ontologies/DOLCE-Lite.owl#temporal-quality"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="http://www.loa-cnr.it/ontologies/DOLCE-Lite.owl#temporal-region"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#AbsenceConstraint"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#AbsenceDependency"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#Action"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#ActionOfCollective"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#ActionOfOrganization"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#AgentiveEntity"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#Building"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#BusinessProcess"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#Capacity"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#CardinalityConstraint"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#CollectiveKnowledge"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#CollectiveObjective"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#CommunicationNetwork"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#CoreProcess"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#CrucialKnowledge"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#CulminatedProcess"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#DateLimit"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#DeadlineExpiryEvent"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#DeadlineOfMessageExchange"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#DeliberateAction"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#Description"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#DesignDocument"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#DistalIntention"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#Documentation"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#Duration"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#Equipment"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#ExplicitableKnowledge"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#ExplicitedKnowledge"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#Expression"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#ExternalKnowledge"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#ExternalProcess"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#ExternalRisk"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#FinancialRisk"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#FlexibleTimeConstraint"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#HumanResource"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#ICT"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#ImmaterialResource"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#IndividualKnowledge"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#IndividualObjective"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#InflexibleTimeConstraint"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#InformationSystem"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#Infrastructure"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#Inscription"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#InstructionalDescription"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#Intention"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#InterActivityTemporalConstraint"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#InterProcessTemporalConstraint"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#InternalKnowledge"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#InternalProcess"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#InternalRisk"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#IntraActivityTemporalConstraint"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#Knowledge"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#KnowledgeExpression"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#KnowledgeIntensiveProcess"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#KnowledgeOfOrganization"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#LegalRequirement"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#ManagementProcess"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#MaterialResource"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#MonitoringAndMeasuringResource"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#NonCrucialKnowledge"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#Norm"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#Objective"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#OperationalIndicator"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#OperationalKnowledge"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#OperationalObjective"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#OperationalProcess"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#OperationalRisk"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#Opportunity"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#OrganizationalKnowledge"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#OrganizationalObjective"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#PartialExternalProcess"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#PerformanceIndicator"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#PhysicalArtefact"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#PhysicalKnowledgeSupport"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#PhysicalSupport"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#PotentiallyCrucialKnowledge"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#Proposition"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#QualitativeIndicator"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#QualityArtefact"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#QualityDescription"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#QualityDocument"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#QualityIndicator"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#QualityInformationSystem"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#QualityObjective"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#QualityPlan"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#QuantitativeIndicator"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#Record"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#RecurringEvent"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#RegulatoryRequirement"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#Resource"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#Risk"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#ScheduledEvent"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#SensitiveBusinessProcess"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#Software"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#SpecificPeriod"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#SpecificationDocument"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#StartEndTimeConstraint"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#StrategicIndicator"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#StrategicKnowledge"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#StrategicObjective"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#StrategicProcess"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#StrategicRisk"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#SupportProcess"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#TacitKnowledge"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#TemporalConstraint"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#TemporalDependency"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#TemporalEvent"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#TimeCycle"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#TimeDate"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#TransportMeans"/>
+    </Declaration>
+    <Declaration>
+        <ObjectProperty IRI="#affectsMeasurementOf"/>
+    </Declaration>
+    <Declaration>
+        <ObjectProperty IRI="#allowsCarryingOut"/>
+    </Declaration>
+    <Declaration>
+        <ObjectProperty IRI="#bears"/>
+    </Declaration>
+    <Declaration>
+        <ObjectProperty IRI="#bearsCapacityToEnable"/>
+    </Declaration>
+    <Declaration>
+        <ObjectProperty IRI="#enablesObjective"/>
+    </Declaration>
+    <Declaration>
+        <ObjectProperty IRI="#expresses"/>
+    </Declaration>
+    <Declaration>
+        <ObjectProperty IRI="#hasForContent"/>
+    </Declaration>
+    <Declaration>
+        <ObjectProperty IRI="#hasForOpportunity"/>
+    </Declaration>
+    <Declaration>
+        <ObjectProperty IRI="#hasForResult"/>
+    </Declaration>
+    <Declaration>
+        <ObjectProperty IRI="#hasForRisk"/>
+    </Declaration>
+    <Declaration>
+        <ObjectProperty IRI="#hasObjective"/>
+    </Declaration>
+    <Declaration>
+        <ObjectProperty IRI="#hasTemporalConstraint"/>
+    </Declaration>
+    <Declaration>
+        <ObjectProperty IRI="#hasTemporalQuality"/>
+    </Declaration>
+    <Declaration>
+        <ObjectProperty IRI="#indicatesRisk"/>
+    </Declaration>
+    <Declaration>
+        <ObjectProperty IRI="#isControlledBy"/>
+    </Declaration>
+    <Declaration>
+        <ObjectProperty IRI="#isDocumentedBy"/>
+    </Declaration>
+    <Declaration>
+        <ObjectProperty IRI="#isEvaluatedBy"/>
+    </Declaration>
+    <Declaration>
+        <ObjectProperty IRI="#isMeasuredBy"/>
+    </Declaration>
+    <Declaration>
+        <ObjectProperty IRI="#isMonitoredBy"/>
+    </Declaration>
+    <Declaration>
+        <ObjectProperty IRI="#isObjectiveOf"/>
+    </Declaration>
+    <Declaration>
+        <ObjectProperty IRI="#isTemporalQualityOf"/>
+    </Declaration>
+    <Declaration>
+        <ObjectProperty IRI="#isUsedByProcess"/>
+    </Declaration>
+    <Declaration>
+        <ObjectProperty IRI="#measures"/>
+    </Declaration>
+    <Declaration>
+        <ObjectProperty IRI="#refersTo"/>
+    </Declaration>
+    <Declaration>
+        <ObjectProperty IRI="#refersToQuality"/>
+    </Declaration>
+    <Declaration>
+        <ObjectProperty IRI="#supportsProcess"/>
+    </Declaration>
+    <Declaration>
+        <ObjectProperty IRI="#uses"/>
+    </Declaration>
+    <Declaration>
+        <ObjectProperty IRI="#usesResource"/>
+    </Declaration>
+    <Declaration>
+        <DataProperty IRI="#hasMeasuredValue"/>
+    </Declaration>
+    <Declaration>
+        <DataProperty IRI="#hasTargetValue"/>
+    </Declaration>
+    <Declaration>
+        <DataProperty IRI="#hasUnit"/>
+    </Declaration>
+    <Declaration>
+        <DataProperty IRI="#hasValue"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="#Doc_Goods_Receipt"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="#Doc_Inventory_Record"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="#Doc_Purchase_Order"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="#Doc_Purchase_Request"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="#Doc_Quotation_Request"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="#Doc_Supplier_List"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="#KPI_Delivery_Time"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="#KPI_Number_Complaints"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="#KPI_Purchase_Cost"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="#KPI_Satisfaction_Rate"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="#KPI_Transport_Cost"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="#KPI_Validation_Time_Level1"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="#KPI_Validation_Time_Level2"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="#Know_IT_Equipment_Specifications"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="#Know_Purchase_Regulatory_Requirements"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="#Know_Purchase_Validation_Rules"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="#Know_Supplier_Consultation_Rules"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="#Obj_OnTime_Delivery"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="#Obj_Optimize_Supplier_Selection"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="#Proc_Purchase_Logistics"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="#Res_Department_Manager"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="#Res_General_Manager"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="#Res_IT_Equipment_Requester"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="#Res_Infrastructure_Manager"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="#Res_Purchasing_Manager"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="#Res_Supplies_Requester"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="#Risk_Procurement_Delay"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="#Risk_Project_Delay"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="#Risk_Purchase_Validation_Delay"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="#Risk_Reputation_Damage"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="#TD_Max_Validation_L1_1Day"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="#TD_Max_Validation_L2_2Days"/>
+    </Declaration>
+    <Declaration>
+        <AnnotationProperty IRI="http://swrl.stanford.edu/ontologies/3.3/swrla.owl#isRuleEnabled"/>
+    </Declaration>
+    <SubClassOf>
+        <Class IRI="http://www.loa-cnr.it/ontologies/DOLCE-Lite.owl#accomplishment"/>
+        <Class IRI="http://www.loa-cnr.it/ontologies/DOLCE-Lite.owl#particular"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="http://www.loa-cnr.it/ontologies/DOLCE-Lite.owl#quale"/>
+        <Class IRI="http://www.loa-cnr.it/ontologies/DOLCE-Lite.owl#quality-space"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#AbsenceConstraint"/>
+        <Class IRI="#IntraActivityTemporalConstraint"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#AbsenceDependency"/>
+        <Class IRI="#InterActivityTemporalConstraint"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#Action"/>
+        <Class IRI="http://www.loa-cnr.it/ontologies/DOLCE-Lite.owl#accomplishment"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#ActionOfCollective"/>
+        <Class IRI="#Action"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#ActionOfOrganization"/>
+        <Class IRI="#ActionOfCollective"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#AgentiveEntity"/>
+        <Class IRI="http://www.loa-cnr.it/ontologies/DOLCE-Lite.owl#endurant"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#Building"/>
+        <Class IRI="#Infrastructure"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#BusinessProcess"/>
+        <Class IRI="#ActionOfOrganization"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#BusinessProcess"/>
+        <Class IRI="#CulminatedProcess"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#BusinessProcess"/>
+        <Class IRI="#DeliberateAction"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#BusinessProcess"/>
+        <ObjectSomeValuesFrom>
+            <ObjectProperty IRI="#isControlledBy"/>
+            <Class IRI="#DistalIntention"/>
+        </ObjectSomeValuesFrom>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#Capacity"/>
+        <Class IRI="http://www.loa-cnr.it/ontologies/DOLCE-Lite.owl#state"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#CardinalityConstraint"/>
+        <Class IRI="#IntraActivityTemporalConstraint"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#CollectiveKnowledge"/>
+        <Class IRI="#Knowledge"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#CollectiveObjective"/>
+        <Class IRI="#Objective"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#CommunicationNetwork"/>
+        <Class IRI="#ICT"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#CoreProcess"/>
+        <Class IRI="#BusinessProcess"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#CrucialKnowledge"/>
+        <Class IRI="#Knowledge"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#CulminatedProcess"/>
+        <Class IRI="#Action"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#DateLimit"/>
+        <Class IRI="#IntraActivityTemporalConstraint"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#DeadlineExpiryEvent"/>
+        <Class IRI="#TemporalEvent"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#DeadlineOfMessageExchange"/>
+        <Class IRI="#InterProcessTemporalConstraint"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#DeliberateAction"/>
+        <Class IRI="#Action"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#DesignDocument"/>
+        <Class IRI="#Documentation"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#DistalIntention"/>
+        <Class IRI="#Intention"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#DistalIntention"/>
+        <ObjectSomeValuesFrom>
+            <ObjectProperty IRI="#hasForContent"/>
+            <Class IRI="#Objective"/>
+        </ObjectSomeValuesFrom>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#Documentation"/>
+        <Class IRI="#QualityDocument"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#Duration"/>
+        <Class IRI="http://www.loa-cnr.it/ontologies/DOLCE-Lite.owl#temporal-quality"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#Equipment"/>
+        <Class IRI="#Infrastructure"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#ExplicitableKnowledge"/>
+        <Class IRI="#Knowledge"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#ExplicitedKnowledge"/>
+        <Class IRI="#Knowledge"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#Expression"/>
+        <Class IRI="http://www.loa-cnr.it/ontologies/DOLCE-Lite.owl#endurant"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#ExternalKnowledge"/>
+        <Class IRI="#Knowledge"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#ExternalProcess"/>
+        <Class IRI="#BusinessProcess"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#ExternalRisk"/>
+        <Class IRI="#Risk"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#FinancialRisk"/>
+        <Class IRI="#Risk"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#FlexibleTimeConstraint"/>
+        <Class IRI="#InterActivityTemporalConstraint"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#HumanResource"/>
+        <Class IRI="#AgentiveEntity"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#HumanResource"/>
+        <Class IRI="#MaterialResource"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#ICT"/>
+        <Class IRI="#Infrastructure"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#ImmaterialResource"/>
+        <Class IRI="#Resource"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#IndividualKnowledge"/>
+        <Class IRI="#Knowledge"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#IndividualObjective"/>
+        <Class IRI="#Objective"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#InflexibleTimeConstraint"/>
+        <Class IRI="#InterActivityTemporalConstraint"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#InformationSystem"/>
+        <Class IRI="#ICT"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#Infrastructure"/>
+        <Class IRI="#MaterialResource"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#Inscription"/>
+        <Class IRI="http://www.loa-cnr.it/ontologies/DOLCE-Lite.owl#endurant"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#InstructionalDescription"/>
+        <Class IRI="#Description"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#Intention"/>
+        <Class IRI="http://www.loa-cnr.it/ontologies/DOLCE-Lite.owl#accomplishment"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#InterActivityTemporalConstraint"/>
+        <Class IRI="#TemporalConstraint"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#InterProcessTemporalConstraint"/>
+        <Class IRI="#TemporalConstraint"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#InternalKnowledge"/>
+        <Class IRI="#Knowledge"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#InternalProcess"/>
+        <Class IRI="#BusinessProcess"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#InternalRisk"/>
+        <Class IRI="#Risk"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#IntraActivityTemporalConstraint"/>
+        <Class IRI="#TemporalConstraint"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#Knowledge"/>
+        <Class IRI="#Capacity"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#KnowledgeExpression"/>
+        <Class IRI="#Knowledge"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#KnowledgeIntensiveProcess"/>
+        <Class IRI="#BusinessProcess"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#KnowledgeOfOrganization"/>
+        <Class IRI="#CollectiveKnowledge"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#LegalRequirement"/>
+        <Class IRI="#QualityDescription"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#ManagementProcess"/>
+        <Class IRI="#BusinessProcess"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#MaterialResource"/>
+        <Class IRI="#Resource"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#MonitoringAndMeasuringResource"/>
+        <Class IRI="#MaterialResource"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#NonCrucialKnowledge"/>
+        <Class IRI="#Knowledge"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#Norm"/>
+        <Class IRI="#QualityDescription"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#Objective"/>
+        <Class IRI="#Proposition"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#OperationalIndicator"/>
+        <Class IRI="#PerformanceIndicator"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#OperationalIndicator"/>
+        <ObjectAllValuesFrom>
+            <ObjectProperty IRI="#measures"/>
+            <Class IRI="#OperationalProcess"/>
+        </ObjectAllValuesFrom>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#OperationalKnowledge"/>
+        <Class IRI="#Knowledge"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#OperationalObjective"/>
+        <Class IRI="#OrganizationalObjective"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#OperationalProcess"/>
+        <Class IRI="#BusinessProcess"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#OperationalRisk"/>
+        <Class IRI="#Risk"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#Opportunity"/>
+        <Class IRI="#Description"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#OrganizationalKnowledge"/>
+        <Class IRI="#CollectiveKnowledge"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#OrganizationalObjective"/>
+        <Class IRI="#CollectiveObjective"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#PartialExternalProcess"/>
+        <Class IRI="#BusinessProcess"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#PerformanceIndicator"/>
+        <Class IRI="#Description"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#PerformanceIndicator"/>
+        <ObjectSomeValuesFrom>
+            <ObjectProperty IRI="#refersToQuality"/>
+            <Class IRI="http://www.loa-cnr.it/ontologies/DOLCE-Lite.owl#quality"/>
+        </ObjectSomeValuesFrom>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#PhysicalArtefact"/>
+        <Class IRI="http://www.loa-cnr.it/ontologies/DOLCE-Lite.owl#endurant"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#PhysicalKnowledgeSupport"/>
+        <Class IRI="#PhysicalSupport"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#PhysicalSupport"/>
+        <Class IRI="#PhysicalArtefact"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#PotentiallyCrucialKnowledge"/>
+        <Class IRI="#Knowledge"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#Proposition"/>
+        <Class IRI="#Description"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#QualitativeIndicator"/>
+        <Class IRI="#PerformanceIndicator"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#QualityDescription"/>
+        <Class IRI="#InstructionalDescription"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#QualityDocument"/>
+        <Class IRI="#PhysicalSupport"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#QualityIndicator"/>
+        <Class IRI="#PerformanceIndicator"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#QualityObjective"/>
+        <Class IRI="#OrganizationalObjective"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#QualityPlan"/>
+        <Class IRI="#Documentation"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#QuantitativeIndicator"/>
+        <Class IRI="#PerformanceIndicator"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#Record"/>
+        <Class IRI="#QualityDocument"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#RecurringEvent"/>
+        <Class IRI="#TemporalEvent"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#RegulatoryRequirement"/>
+        <Class IRI="#QualityDescription"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#Resource"/>
+        <Class IRI="http://www.loa-cnr.it/ontologies/DOLCE-Lite.owl#endurant"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#Risk"/>
+        <Class IRI="#Description"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#ScheduledEvent"/>
+        <Class IRI="#TemporalEvent"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#SensitiveBusinessProcess"/>
+        <Class IRI="#BusinessProcess"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#Software"/>
+        <Class IRI="#ImmaterialResource"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#SpecificPeriod"/>
+        <Class IRI="http://www.loa-cnr.it/ontologies/DOLCE-Lite.owl#temporal-region"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#SpecificationDocument"/>
+        <Class IRI="#Documentation"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#StartEndTimeConstraint"/>
+        <Class IRI="#IntraActivityTemporalConstraint"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#StrategicIndicator"/>
+        <Class IRI="#PerformanceIndicator"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#StrategicKnowledge"/>
+        <Class IRI="#Knowledge"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#StrategicObjective"/>
+        <Class IRI="#OrganizationalObjective"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#StrategicProcess"/>
+        <Class IRI="#BusinessProcess"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#StrategicRisk"/>
+        <Class IRI="#Risk"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#SupportProcess"/>
+        <Class IRI="#BusinessProcess"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#TacitKnowledge"/>
+        <Class IRI="#Knowledge"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#TemporalConstraint"/>
+        <Class IRI="#InstructionalDescription"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#TemporalDependency"/>
+        <Class IRI="#InterActivityTemporalConstraint"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#TemporalEvent"/>
+        <Class IRI="http://www.loa-cnr.it/ontologies/DOLCE-Lite.owl#event"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#TimeCycle"/>
+        <Class IRI="#IntraActivityTemporalConstraint"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#TimeDate"/>
+        <Class IRI="http://www.loa-cnr.it/ontologies/DOLCE-Lite.owl#temporal-region"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#TransportMeans"/>
+        <Class IRI="#Infrastructure"/>
+    </SubClassOf>
+    <DisjointClasses>
+        <Class IRI="#AbsenceDependency"/>
+        <Class IRI="#TemporalDependency"/>
+    </DisjointClasses>
+    <DisjointClasses>
+        <Class IRI="#CollectiveKnowledge"/>
+        <Class IRI="#IndividualKnowledge"/>
+    </DisjointClasses>
+    <DisjointClasses>
+        <Class IRI="#CollectiveObjective"/>
+        <Class IRI="#IndividualObjective"/>
+    </DisjointClasses>
+    <DisjointClasses>
+        <Class IRI="#CoreProcess"/>
+        <Class IRI="#ManagementProcess"/>
+    </DisjointClasses>
+    <DisjointClasses>
+        <Class IRI="#CoreProcess"/>
+        <Class IRI="#SupportProcess"/>
+    </DisjointClasses>
+    <DisjointClasses>
+        <Class IRI="#CrucialKnowledge"/>
+        <Class IRI="#NonCrucialKnowledge"/>
+    </DisjointClasses>
+    <DisjointClasses>
+        <Class IRI="#CrucialKnowledge"/>
+        <Class IRI="#PotentiallyCrucialKnowledge"/>
+    </DisjointClasses>
+    <DisjointClasses>
+        <Class IRI="#Documentation"/>
+        <Class IRI="#Record"/>
+    </DisjointClasses>
+    <DisjointClasses>
+        <Class IRI="#ExternalKnowledge"/>
+        <Class IRI="#InternalKnowledge"/>
+    </DisjointClasses>
+    <DisjointClasses>
+        <Class IRI="#ExternalProcess"/>
+        <Class IRI="#InternalProcess"/>
+    </DisjointClasses>
+    <DisjointClasses>
+        <Class IRI="#ExternalProcess"/>
+        <Class IRI="#PartialExternalProcess"/>
+    </DisjointClasses>
+    <DisjointClasses>
+        <Class IRI="#ExternalRisk"/>
+        <Class IRI="#InternalRisk"/>
+    </DisjointClasses>
+    <DisjointClasses>
+        <Class IRI="#FlexibleTimeConstraint"/>
+        <Class IRI="#InflexibleTimeConstraint"/>
+    </DisjointClasses>
+    <DisjointClasses>
+        <Class IRI="#ImmaterialResource"/>
+        <Class IRI="#MaterialResource"/>
+    </DisjointClasses>
+    <DisjointClasses>
+        <Class IRI="#InterActivityTemporalConstraint"/>
+        <Class IRI="#InterProcessTemporalConstraint"/>
+    </DisjointClasses>
+    <DisjointClasses>
+        <Class IRI="#InterActivityTemporalConstraint"/>
+        <Class IRI="#IntraActivityTemporalConstraint"/>
+    </DisjointClasses>
+    <DisjointClasses>
+        <Class IRI="#InterProcessTemporalConstraint"/>
+        <Class IRI="#IntraActivityTemporalConstraint"/>
+    </DisjointClasses>
+    <DisjointClasses>
+        <Class IRI="#InternalProcess"/>
+        <Class IRI="#PartialExternalProcess"/>
+    </DisjointClasses>
+    <DisjointClasses>
+        <Class IRI="#ManagementProcess"/>
+        <Class IRI="#SupportProcess"/>
+    </DisjointClasses>
+    <DisjointClasses>
+        <Class IRI="#NonCrucialKnowledge"/>
+        <Class IRI="#PotentiallyCrucialKnowledge"/>
+    </DisjointClasses>
+    <DisjointClasses>
+        <Class IRI="#OperationalIndicator"/>
+        <Class IRI="#StrategicIndicator"/>
+    </DisjointClasses>
+    <DisjointClasses>
+        <Class IRI="#OperationalKnowledge"/>
+        <Class IRI="#StrategicKnowledge"/>
+    </DisjointClasses>
+    <DisjointClasses>
+        <Class IRI="#OperationalObjective"/>
+        <Class IRI="#StrategicObjective"/>
+    </DisjointClasses>
+    <DisjointClasses>
+        <Class IRI="#OperationalProcess"/>
+        <Class IRI="#StrategicProcess"/>
+    </DisjointClasses>
+    <DisjointClasses>
+        <Class IRI="#OperationalRisk"/>
+        <Class IRI="#StrategicRisk"/>
+    </DisjointClasses>
+    <DisjointClasses>
+        <Class IRI="#Opportunity"/>
+        <Class IRI="#Risk"/>
+    </DisjointClasses>
+    <DisjointClasses>
+        <Class IRI="#QualitativeIndicator"/>
+        <Class IRI="#QuantitativeIndicator"/>
+    </DisjointClasses>
+    <ClassAssertion>
+        <Class IRI="#QualityDocument"/>
+        <NamedIndividual IRI="#Doc_Goods_Receipt"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="#QualityDocument"/>
+        <NamedIndividual IRI="#Doc_Inventory_Record"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="#QualityDocument"/>
+        <NamedIndividual IRI="#Doc_Purchase_Order"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="#QualityDocument"/>
+        <NamedIndividual IRI="#Doc_Purchase_Request"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="#QualityDocument"/>
+        <NamedIndividual IRI="#Doc_Quotation_Request"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="#QualityDocument"/>
+        <NamedIndividual IRI="#Doc_Supplier_List"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="#PerformanceIndicator"/>
+        <NamedIndividual IRI="#KPI_Delivery_Time"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="#PerformanceIndicator"/>
+        <NamedIndividual IRI="#KPI_Number_Complaints"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="#PerformanceIndicator"/>
+        <NamedIndividual IRI="#KPI_Purchase_Cost"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="#PerformanceIndicator"/>
+        <NamedIndividual IRI="#KPI_Satisfaction_Rate"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="#PerformanceIndicator"/>
+        <NamedIndividual IRI="#KPI_Transport_Cost"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="#PerformanceIndicator"/>
+        <NamedIndividual IRI="#KPI_Validation_Time_Level1"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="#PerformanceIndicator"/>
+        <NamedIndividual IRI="#KPI_Validation_Time_Level2"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="#Knowledge"/>
+        <NamedIndividual IRI="#Know_IT_Equipment_Specifications"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="#Knowledge"/>
+        <NamedIndividual IRI="#Know_Purchase_Regulatory_Requirements"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="#Knowledge"/>
+        <NamedIndividual IRI="#Know_Purchase_Validation_Rules"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="#Knowledge"/>
+        <NamedIndividual IRI="#Know_Supplier_Consultation_Rules"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="#Objective"/>
+        <NamedIndividual IRI="#Obj_OnTime_Delivery"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="#Objective"/>
+        <NamedIndividual IRI="#Obj_Optimize_Supplier_Selection"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="#BusinessProcess"/>
+        <NamedIndividual IRI="#Proc_Purchase_Logistics"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="#HumanResource"/>
+        <NamedIndividual IRI="#Res_Department_Manager"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="#HumanResource"/>
+        <NamedIndividual IRI="#Res_General_Manager"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="#HumanResource"/>
+        <NamedIndividual IRI="#Res_IT_Equipment_Requester"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="#HumanResource"/>
+        <NamedIndividual IRI="#Res_Infrastructure_Manager"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="#HumanResource"/>
+        <NamedIndividual IRI="#Res_Purchasing_Manager"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="#HumanResource"/>
+        <NamedIndividual IRI="#Res_Supplies_Requester"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="#ExternalRisk"/>
+        <NamedIndividual IRI="#Risk_Procurement_Delay"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="#Risk"/>
+        <NamedIndividual IRI="#Risk_Procurement_Delay"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="#ExternalRisk"/>
+        <NamedIndividual IRI="#Risk_Project_Delay"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="#Risk"/>
+        <NamedIndividual IRI="#Risk_Project_Delay"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="#InternalRisk"/>
+        <NamedIndividual IRI="#Risk_Purchase_Validation_Delay"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="#ExternalRisk"/>
+        <NamedIndividual IRI="#Risk_Reputation_Damage"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="#Risk"/>
+        <NamedIndividual IRI="#Risk_Reputation_Damage"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="#TemporalConstraint"/>
+        <NamedIndividual IRI="#TD_Max_Validation_L1_1Day"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="#TemporalConstraint"/>
+        <NamedIndividual IRI="#TD_Max_Validation_L2_2Days"/>
+    </ClassAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty IRI="#isMeasuredBy"/>
+        <NamedIndividual IRI="#Obj_OnTime_Delivery"/>
+        <NamedIndividual IRI="#KPI_Delivery_Time"/>
+    </ObjectPropertyAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty IRI="#isMeasuredBy"/>
+        <NamedIndividual IRI="#Obj_Optimize_Supplier_Selection"/>
+        <NamedIndividual IRI="#KPI_Purchase_Cost"/>
+    </ObjectPropertyAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty IRI="#hasForRisk"/>
+        <NamedIndividual IRI="#Proc_Purchase_Logistics"/>
+        <NamedIndividual IRI="#Risk_Procurement_Delay"/>
+    </ObjectPropertyAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty IRI="#hasForRisk"/>
+        <NamedIndividual IRI="#Proc_Purchase_Logistics"/>
+        <NamedIndividual IRI="#Risk_Project_Delay"/>
+    </ObjectPropertyAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty IRI="#hasForRisk"/>
+        <NamedIndividual IRI="#Proc_Purchase_Logistics"/>
+        <NamedIndividual IRI="#Risk_Purchase_Validation_Delay"/>
+    </ObjectPropertyAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty IRI="#hasForRisk"/>
+        <NamedIndividual IRI="#Proc_Purchase_Logistics"/>
+        <NamedIndividual IRI="#Risk_Reputation_Damage"/>
+    </ObjectPropertyAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty IRI="#hasObjective"/>
+        <NamedIndividual IRI="#Proc_Purchase_Logistics"/>
+        <NamedIndividual IRI="#Obj_OnTime_Delivery"/>
+    </ObjectPropertyAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty IRI="#hasObjective"/>
+        <NamedIndividual IRI="#Proc_Purchase_Logistics"/>
+        <NamedIndividual IRI="#Obj_Optimize_Supplier_Selection"/>
+    </ObjectPropertyAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty IRI="#hasTemporalConstraint"/>
+        <NamedIndividual IRI="#Proc_Purchase_Logistics"/>
+        <NamedIndividual IRI="#TD_Max_Validation_L1_1Day"/>
+    </ObjectPropertyAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty IRI="#hasTemporalConstraint"/>
+        <NamedIndividual IRI="#Proc_Purchase_Logistics"/>
+        <NamedIndividual IRI="#TD_Max_Validation_L2_2Days"/>
+    </ObjectPropertyAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty IRI="#isDocumentedBy"/>
+        <NamedIndividual IRI="#Proc_Purchase_Logistics"/>
+        <NamedIndividual IRI="#Doc_Goods_Receipt"/>
+    </ObjectPropertyAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty IRI="#isDocumentedBy"/>
+        <NamedIndividual IRI="#Proc_Purchase_Logistics"/>
+        <NamedIndividual IRI="#Doc_Inventory_Record"/>
+    </ObjectPropertyAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty IRI="#isDocumentedBy"/>
+        <NamedIndividual IRI="#Proc_Purchase_Logistics"/>
+        <NamedIndividual IRI="#Doc_Purchase_Order"/>
+    </ObjectPropertyAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty IRI="#isDocumentedBy"/>
+        <NamedIndividual IRI="#Proc_Purchase_Logistics"/>
+        <NamedIndividual IRI="#Doc_Purchase_Request"/>
+    </ObjectPropertyAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty IRI="#isDocumentedBy"/>
+        <NamedIndividual IRI="#Proc_Purchase_Logistics"/>
+        <NamedIndividual IRI="#Doc_Quotation_Request"/>
+    </ObjectPropertyAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty IRI="#isDocumentedBy"/>
+        <NamedIndividual IRI="#Proc_Purchase_Logistics"/>
+        <NamedIndividual IRI="#Doc_Supplier_List"/>
+    </ObjectPropertyAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty IRI="#isMonitoredBy"/>
+        <NamedIndividual IRI="#Proc_Purchase_Logistics"/>
+        <NamedIndividual IRI="#KPI_Delivery_Time"/>
+    </ObjectPropertyAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty IRI="#isMonitoredBy"/>
+        <NamedIndividual IRI="#Proc_Purchase_Logistics"/>
+        <NamedIndividual IRI="#KPI_Number_Complaints"/>
+    </ObjectPropertyAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty IRI="#isMonitoredBy"/>
+        <NamedIndividual IRI="#Proc_Purchase_Logistics"/>
+        <NamedIndividual IRI="#KPI_Purchase_Cost"/>
+    </ObjectPropertyAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty IRI="#isMonitoredBy"/>
+        <NamedIndividual IRI="#Proc_Purchase_Logistics"/>
+        <NamedIndividual IRI="#KPI_Satisfaction_Rate"/>
+    </ObjectPropertyAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty IRI="#isMonitoredBy"/>
+        <NamedIndividual IRI="#Proc_Purchase_Logistics"/>
+        <NamedIndividual IRI="#KPI_Transport_Cost"/>
+    </ObjectPropertyAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty IRI="#isMonitoredBy"/>
+        <NamedIndividual IRI="#Proc_Purchase_Logistics"/>
+        <NamedIndividual IRI="#KPI_Validation_Time_Level1"/>
+    </ObjectPropertyAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty IRI="#isMonitoredBy"/>
+        <NamedIndividual IRI="#Proc_Purchase_Logistics"/>
+        <NamedIndividual IRI="#KPI_Validation_Time_Level2"/>
+    </ObjectPropertyAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty IRI="#uses"/>
+        <NamedIndividual IRI="#Proc_Purchase_Logistics"/>
+        <NamedIndividual IRI="#Know_IT_Equipment_Specifications"/>
+    </ObjectPropertyAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty IRI="#uses"/>
+        <NamedIndividual IRI="#Proc_Purchase_Logistics"/>
+        <NamedIndividual IRI="#Know_Purchase_Regulatory_Requirements"/>
+    </ObjectPropertyAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty IRI="#uses"/>
+        <NamedIndividual IRI="#Proc_Purchase_Logistics"/>
+        <NamedIndividual IRI="#Know_Purchase_Validation_Rules"/>
+    </ObjectPropertyAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty IRI="#uses"/>
+        <NamedIndividual IRI="#Proc_Purchase_Logistics"/>
+        <NamedIndividual IRI="#Know_Supplier_Consultation_Rules"/>
+    </ObjectPropertyAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty IRI="#bearsCapacityToEnable"/>
+        <NamedIndividual IRI="#Res_Department_Manager"/>
+        <NamedIndividual IRI="#Proc_Purchase_Logistics"/>
+    </ObjectPropertyAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty IRI="#bearsCapacityToEnable"/>
+        <NamedIndividual IRI="#Res_General_Manager"/>
+        <NamedIndividual IRI="#Proc_Purchase_Logistics"/>
+    </ObjectPropertyAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty IRI="#bearsCapacityToEnable"/>
+        <NamedIndividual IRI="#Res_IT_Equipment_Requester"/>
+        <NamedIndividual IRI="#Proc_Purchase_Logistics"/>
+    </ObjectPropertyAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty IRI="#bearsCapacityToEnable"/>
+        <NamedIndividual IRI="#Res_Infrastructure_Manager"/>
+        <NamedIndividual IRI="#Proc_Purchase_Logistics"/>
+    </ObjectPropertyAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty IRI="#bearsCapacityToEnable"/>
+        <NamedIndividual IRI="#Res_Purchasing_Manager"/>
+        <NamedIndividual IRI="#Proc_Purchase_Logistics"/>
+    </ObjectPropertyAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty IRI="#bearsCapacityToEnable"/>
+        <NamedIndividual IRI="#Res_Supplies_Requester"/>
+        <NamedIndividual IRI="#Proc_Purchase_Logistics"/>
+    </ObjectPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#hasUnit"/>
+        <NamedIndividual IRI="#KPI_Delivery_Time"/>
+        <Literal>day</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#hasTargetValue"/>
+        <NamedIndividual IRI="#KPI_Number_Complaints"/>
+        <Literal datatypeIRI="http://www.w3.org/2001/XMLSchema#decimal">0</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#hasUnit"/>
+        <NamedIndividual IRI="#KPI_Number_Complaints"/>
+        <Literal>count</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#hasUnit"/>
+        <NamedIndividual IRI="#KPI_Purchase_Cost"/>
+        <Literal>TND</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#hasUnit"/>
+        <NamedIndividual IRI="#KPI_Satisfaction_Rate"/>
+        <Literal>%</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#hasUnit"/>
+        <NamedIndividual IRI="#KPI_Transport_Cost"/>
+        <Literal>TND</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#hasMeasuredValue"/>
+        <NamedIndividual IRI="#KPI_Validation_Time_Level1"/>
+        <Literal datatypeIRI="http://www.w3.org/2001/XMLSchema#decimal">0.75</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#hasTargetValue"/>
+        <NamedIndividual IRI="#KPI_Validation_Time_Level1"/>
+        <Literal datatypeIRI="http://www.w3.org/2001/XMLSchema#decimal">1</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#hasUnit"/>
+        <NamedIndividual IRI="#KPI_Validation_Time_Level1"/>
+        <Literal>day</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#hasMeasuredValue"/>
+        <NamedIndividual IRI="#KPI_Validation_Time_Level2"/>
+        <Literal datatypeIRI="http://www.w3.org/2001/XMLSchema#decimal">1.5</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#hasTargetValue"/>
+        <NamedIndividual IRI="#KPI_Validation_Time_Level2"/>
+        <Literal datatypeIRI="http://www.w3.org/2001/XMLSchema#decimal">2</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#hasUnit"/>
+        <NamedIndividual IRI="#KPI_Validation_Time_Level2"/>
+        <Literal>day</Literal>
+    </DataPropertyAssertion>
+    <InverseObjectProperties>
+        <ObjectProperty IRI="#hasObjective"/>
+        <ObjectProperty IRI="#isObjectiveOf"/>
+    </InverseObjectProperties>
+    <InverseObjectProperties>
+        <ObjectProperty IRI="#isMeasuredBy"/>
+        <ObjectProperty IRI="#measures"/>
+    </InverseObjectProperties>
+    <InverseObjectProperties>
+        <ObjectProperty IRI="#isUsedByProcess"/>
+        <ObjectProperty IRI="#usesResource"/>
+    </InverseObjectProperties>
+    <ObjectPropertyDomain>
+        <ObjectProperty IRI="#affectsMeasurementOf"/>
+        <Class IRI="#Risk"/>
+    </ObjectPropertyDomain>
+    <ObjectPropertyDomain>
+        <ObjectProperty IRI="#allowsCarryingOut"/>
+        <Class IRI="#PhysicalArtefact"/>
+    </ObjectPropertyDomain>
+    <ObjectPropertyDomain>
+        <ObjectProperty IRI="#bears"/>
+        <Class IRI="#QualityDocument"/>
+    </ObjectPropertyDomain>
+    <ObjectPropertyDomain>
+        <ObjectProperty IRI="#bearsCapacityToEnable"/>
+        <Class IRI="#Resource"/>
+    </ObjectPropertyDomain>
+    <ObjectPropertyDomain>
+        <ObjectProperty IRI="#enablesObjective"/>
+        <Class IRI="#Knowledge"/>
+    </ObjectPropertyDomain>
+    <ObjectPropertyDomain>
+        <ObjectProperty IRI="#expresses"/>
+        <Class IRI="#Expression"/>
+    </ObjectPropertyDomain>
+    <ObjectPropertyDomain>
+        <ObjectProperty IRI="#hasForContent"/>
+        <Class IRI="#DistalIntention"/>
+    </ObjectPropertyDomain>
+    <ObjectPropertyDomain>
+        <ObjectProperty IRI="#hasForOpportunity"/>
+        <Class IRI="#BusinessProcess"/>
+    </ObjectPropertyDomain>
+    <ObjectPropertyDomain>
+        <ObjectProperty IRI="#hasForResult"/>
+        <Class IRI="#Action"/>
+    </ObjectPropertyDomain>
+    <ObjectPropertyDomain>
+        <ObjectProperty IRI="#hasForRisk"/>
+        <Class IRI="#BusinessProcess"/>
+    </ObjectPropertyDomain>
+    <ObjectPropertyDomain>
+        <ObjectProperty IRI="#hasObjective"/>
+        <Class IRI="#BusinessProcess"/>
+    </ObjectPropertyDomain>
+    <ObjectPropertyDomain>
+        <ObjectProperty IRI="#hasTemporalConstraint"/>
+        <Class IRI="#BusinessProcess"/>
+    </ObjectPropertyDomain>
+    <ObjectPropertyDomain>
+        <ObjectProperty IRI="#hasTemporalQuality"/>
+        <Class IRI="#BusinessProcess"/>
+    </ObjectPropertyDomain>
+    <ObjectPropertyDomain>
+        <ObjectProperty IRI="#indicatesRisk"/>
+        <Class IRI="#PerformanceIndicator"/>
+    </ObjectPropertyDomain>
+    <ObjectPropertyDomain>
+        <ObjectProperty IRI="#isControlledBy"/>
+        <Class IRI="#BusinessProcess"/>
+    </ObjectPropertyDomain>
+    <ObjectPropertyDomain>
+        <ObjectProperty IRI="#isDocumentedBy"/>
+        <Class IRI="#BusinessProcess"/>
+    </ObjectPropertyDomain>
+    <ObjectPropertyDomain>
+        <ObjectProperty IRI="#isEvaluatedBy"/>
+        <Class IRI="#Risk"/>
+    </ObjectPropertyDomain>
+    <ObjectPropertyDomain>
+        <ObjectProperty IRI="#isMeasuredBy"/>
+        <Class IRI="#Objective"/>
+    </ObjectPropertyDomain>
+    <ObjectPropertyDomain>
+        <ObjectProperty IRI="#isMonitoredBy"/>
+        <Class IRI="#BusinessProcess"/>
+    </ObjectPropertyDomain>
+    <ObjectPropertyDomain>
+        <ObjectProperty IRI="#isObjectiveOf"/>
+        <Class IRI="#Objective"/>
+    </ObjectPropertyDomain>
+    <ObjectPropertyDomain>
+        <ObjectProperty IRI="#isTemporalQualityOf"/>
+        <Class IRI="http://www.loa-cnr.it/ontologies/DOLCE-Lite.owl#temporal-quality"/>
+    </ObjectPropertyDomain>
+    <ObjectPropertyDomain>
+        <ObjectProperty IRI="#isUsedByProcess"/>
+        <Class IRI="#Resource"/>
+    </ObjectPropertyDomain>
+    <ObjectPropertyDomain>
+        <ObjectProperty IRI="#measures"/>
+        <Class IRI="#PerformanceIndicator"/>
+    </ObjectPropertyDomain>
+    <ObjectPropertyDomain>
+        <ObjectProperty IRI="#refersTo"/>
+        <Class IRI="#TemporalConstraint"/>
+    </ObjectPropertyDomain>
+    <ObjectPropertyDomain>
+        <ObjectProperty IRI="#refersToQuality"/>
+        <Class IRI="#PerformanceIndicator"/>
+    </ObjectPropertyDomain>
+    <ObjectPropertyDomain>
+        <ObjectProperty IRI="#supportsProcess"/>
+        <Class IRI="#Knowledge"/>
+    </ObjectPropertyDomain>
+    <ObjectPropertyDomain>
+        <ObjectProperty IRI="#uses"/>
+        <Class IRI="#Action"/>
+    </ObjectPropertyDomain>
+    <ObjectPropertyDomain>
+        <ObjectProperty IRI="#usesResource"/>
+        <Class IRI="#BusinessProcess"/>
+    </ObjectPropertyDomain>
+    <ObjectPropertyRange>
+        <ObjectProperty IRI="#affectsMeasurementOf"/>
+        <Class IRI="#PerformanceIndicator"/>
+    </ObjectPropertyRange>
+    <ObjectPropertyRange>
+        <ObjectProperty IRI="#allowsCarryingOut"/>
+        <Class IRI="#Action"/>
+    </ObjectPropertyRange>
+    <ObjectPropertyRange>
+        <ObjectProperty IRI="#bears"/>
+        <Class IRI="#Inscription"/>
+    </ObjectPropertyRange>
+    <ObjectPropertyRange>
+        <ObjectProperty IRI="#bearsCapacityToEnable"/>
+        <Class IRI="#Action"/>
+    </ObjectPropertyRange>
+    <ObjectPropertyRange>
+        <ObjectProperty IRI="#enablesObjective"/>
+        <Class IRI="#Objective"/>
+    </ObjectPropertyRange>
+    <ObjectPropertyRange>
+        <ObjectProperty IRI="#expresses"/>
+        <Class IRI="#QualityDescription"/>
+    </ObjectPropertyRange>
+    <ObjectPropertyRange>
+        <ObjectProperty IRI="#hasForContent"/>
+        <Class IRI="#Objective"/>
+    </ObjectPropertyRange>
+    <ObjectPropertyRange>
+        <ObjectProperty IRI="#hasForOpportunity"/>
+        <Class IRI="#Opportunity"/>
+    </ObjectPropertyRange>
+    <ObjectPropertyRange>
+        <ObjectProperty IRI="#hasForResult"/>
+        <Class IRI="#Knowledge"/>
+    </ObjectPropertyRange>
+    <ObjectPropertyRange>
+        <ObjectProperty IRI="#hasForRisk"/>
+        <Class IRI="#Risk"/>
+    </ObjectPropertyRange>
+    <ObjectPropertyRange>
+        <ObjectProperty IRI="#hasObjective"/>
+        <Class IRI="#Objective"/>
+    </ObjectPropertyRange>
+    <ObjectPropertyRange>
+        <ObjectProperty IRI="#hasTemporalConstraint"/>
+        <Class IRI="#TemporalConstraint"/>
+    </ObjectPropertyRange>
+    <ObjectPropertyRange>
+        <ObjectProperty IRI="#hasTemporalQuality"/>
+        <Class IRI="http://www.loa-cnr.it/ontologies/DOLCE-Lite.owl#temporal-quality"/>
+    </ObjectPropertyRange>
+    <ObjectPropertyRange>
+        <ObjectProperty IRI="#indicatesRisk"/>
+        <Class IRI="#Risk"/>
+    </ObjectPropertyRange>
+    <ObjectPropertyRange>
+        <ObjectProperty IRI="#isControlledBy"/>
+        <Class IRI="#DistalIntention"/>
+    </ObjectPropertyRange>
+    <ObjectPropertyRange>
+        <ObjectProperty IRI="#isDocumentedBy"/>
+        <Class IRI="#QualityDocument"/>
+    </ObjectPropertyRange>
+    <ObjectPropertyRange>
+        <ObjectProperty IRI="#isEvaluatedBy"/>
+        <Class IRI="#PerformanceIndicator"/>
+    </ObjectPropertyRange>
+    <ObjectPropertyRange>
+        <ObjectProperty IRI="#isMeasuredBy"/>
+        <Class IRI="#PerformanceIndicator"/>
+    </ObjectPropertyRange>
+    <ObjectPropertyRange>
+        <ObjectProperty IRI="#isMonitoredBy"/>
+        <Class IRI="#PerformanceIndicator"/>
+    </ObjectPropertyRange>
+    <ObjectPropertyRange>
+        <ObjectProperty IRI="#isObjectiveOf"/>
+        <Class IRI="#BusinessProcess"/>
+    </ObjectPropertyRange>
+    <ObjectPropertyRange>
+        <ObjectProperty IRI="#isTemporalQualityOf"/>
+        <Class IRI="#BusinessProcess"/>
+    </ObjectPropertyRange>
+    <ObjectPropertyRange>
+        <ObjectProperty IRI="#isUsedByProcess"/>
+        <Class IRI="#BusinessProcess"/>
+    </ObjectPropertyRange>
+    <ObjectPropertyRange>
+        <ObjectProperty IRI="#measures"/>
+        <Class IRI="#Objective"/>
+    </ObjectPropertyRange>
+    <ObjectPropertyRange>
+        <ObjectProperty IRI="#refersTo"/>
+        <Class IRI="http://www.loa-cnr.it/ontologies/DOLCE-Lite.owl#temporal-region"/>
+    </ObjectPropertyRange>
+    <ObjectPropertyRange>
+        <ObjectProperty IRI="#refersToQuality"/>
+        <Class IRI="http://www.loa-cnr.it/ontologies/DOLCE-Lite.owl#quality"/>
+    </ObjectPropertyRange>
+    <ObjectPropertyRange>
+        <ObjectProperty IRI="#supportsProcess"/>
+        <Class IRI="#BusinessProcess"/>
+    </ObjectPropertyRange>
+    <ObjectPropertyRange>
+        <ObjectProperty IRI="#uses"/>
+        <Class IRI="#Knowledge"/>
+    </ObjectPropertyRange>
+    <ObjectPropertyRange>
+        <ObjectProperty IRI="#usesResource"/>
+        <Class IRI="#Resource"/>
+    </ObjectPropertyRange>
+    <DataPropertyDomain>
+        <DataProperty IRI="#hasMeasuredValue"/>
+        <Class IRI="#PerformanceIndicator"/>
+    </DataPropertyDomain>
+    <DataPropertyDomain>
+        <DataProperty IRI="#hasTargetValue"/>
+        <Class IRI="#PerformanceIndicator"/>
+    </DataPropertyDomain>
+    <DataPropertyDomain>
+        <DataProperty IRI="#hasUnit"/>
+        <Class IRI="#PerformanceIndicator"/>
+    </DataPropertyDomain>
+    <DataPropertyRange>
+        <DataProperty IRI="#hasMeasuredValue"/>
+        <Datatype abbreviatedIRI="xsd:decimal"/>
+    </DataPropertyRange>
+    <DataPropertyRange>
+        <DataProperty IRI="#hasTargetValue"/>
+        <Datatype abbreviatedIRI="xsd:decimal"/>
+    </DataPropertyRange>
+    <DataPropertyRange>
+        <DataProperty IRI="#hasUnit"/>
+        <Datatype abbreviatedIRI="xsd:string"/>
+    </DataPropertyRange>
+    <DLSafeRule>
+        <Annotation>
+            <AnnotationProperty IRI="http://swrl.stanford.edu/ontologies/3.3/swrla.owl#isRuleEnabled"/>
+            <Literal datatypeIRI="http://www.w3.org/2001/XMLSchema#boolean">true</Literal>
+        </Annotation>
+        <Annotation>
+            <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
+            <Literal></Literal>
+        </Annotation>
+        <Annotation>
+            <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+            <Literal>Cq3</Literal>
+        </Annotation>
+        <Body>
+            <ObjectPropertyAtom>
+                <ObjectProperty IRI="#hasForRisk"/>
+                <NamedIndividual IRI="#Proc_Purchase_Logistics"/>
+                <Variable IRI="#risk"/>
+            </ObjectPropertyAtom>
+            <ClassAtom>
+                <Class IRI="#ExternalRisk"/>
+                <Variable IRI="#risk"/>
+            </ClassAtom>
+        </Body>
+        <Head>
+            <BuiltInAtom IRI="http://sqwrl.stanford.edu/ontologies/built-ins/3.4/sqwrl.owl#select">
+                <Variable IRI="#risk"/>
+            </BuiltInAtom>
+        </Head>
+    </DLSafeRule>
+    <DLSafeRule>
+        <Annotation>
+            <AnnotationProperty IRI="http://swrl.stanford.edu/ontologies/3.3/swrla.owl#isRuleEnabled"/>
+            <Literal datatypeIRI="http://www.w3.org/2001/XMLSchema#boolean">true</Literal>
+        </Annotation>
+        <Annotation>
+            <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
+            <Literal></Literal>
+        </Annotation>
+        <Annotation>
+            <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+            <Literal>Cq9</Literal>
+        </Annotation>
+        <Body>
+            <ClassAtom>
+                <Class IRI="#Resource"/>
+                <Variable IRI="#resource"/>
+            </ClassAtom>
+            <ObjectPropertyAtom>
+                <ObjectProperty IRI="#bearsCapacityToEnable"/>
+                <Variable IRI="#resource"/>
+                <NamedIndividual IRI="#Proc_Purchase_Logistics"/>
+            </ObjectPropertyAtom>
+        </Body>
+        <Head>
+            <BuiltInAtom IRI="http://sqwrl.stanford.edu/ontologies/built-ins/3.4/sqwrl.owl#select">
+                <Variable IRI="#resource"/>
+            </BuiltInAtom>
+        </Head>
+    </DLSafeRule>
+    <DLSafeRule>
+        <Annotation>
+            <AnnotationProperty IRI="http://swrl.stanford.edu/ontologies/3.3/swrla.owl#isRuleEnabled"/>
+            <Literal datatypeIRI="http://www.w3.org/2001/XMLSchema#boolean">true</Literal>
+        </Annotation>
+        <Annotation>
+            <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
+            <Literal></Literal>
+        </Annotation>
+        <Annotation>
+            <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+            <Literal>Cq2</Literal>
+        </Annotation>
+        <Body>
+            <ObjectPropertyAtom>
+                <ObjectProperty IRI="#hasForRisk"/>
+                <NamedIndividual IRI="#Proc_Purchase_Logistics"/>
+                <Variable IRI="#risk"/>
+            </ObjectPropertyAtom>
+        </Body>
+        <Head>
+            <BuiltInAtom IRI="http://sqwrl.stanford.edu/ontologies/built-ins/3.4/sqwrl.owl#select">
+                <Variable IRI="#risk"/>
+            </BuiltInAtom>
+        </Head>
+    </DLSafeRule>
+    <DLSafeRule>
+        <Annotation>
+            <AnnotationProperty IRI="http://swrl.stanford.edu/ontologies/3.3/swrla.owl#isRuleEnabled"/>
+            <Literal datatypeIRI="http://www.w3.org/2001/XMLSchema#boolean">true</Literal>
+        </Annotation>
+        <Annotation>
+            <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
+            <Literal></Literal>
+        </Annotation>
+        <Annotation>
+            <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+            <Literal>Cq1</Literal>
+        </Annotation>
+        <Body>
+            <ObjectPropertyAtom>
+                <ObjectProperty IRI="#hasObjective"/>
+                <NamedIndividual IRI="#Proc_Purchase_Logistics"/>
+                <Variable IRI="#objective"/>
+            </ObjectPropertyAtom>
+        </Body>
+        <Head>
+            <BuiltInAtom IRI="http://sqwrl.stanford.edu/ontologies/built-ins/3.4/sqwrl.owl#select">
+                <Variable IRI="#objective"/>
+            </BuiltInAtom>
+        </Head>
+    </DLSafeRule>
+    <DLSafeRule>
+        <Annotation>
+            <AnnotationProperty IRI="http://swrl.stanford.edu/ontologies/3.3/swrla.owl#isRuleEnabled"/>
+            <Literal datatypeIRI="http://www.w3.org/2001/XMLSchema#boolean">true</Literal>
+        </Annotation>
+        <Annotation>
+            <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
+            <Literal></Literal>
+        </Annotation>
+        <Annotation>
+            <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+            <Literal>Cq4</Literal>
+        </Annotation>
+        <Body>
+            <ObjectPropertyAtom>
+                <ObjectProperty IRI="#hasObjective"/>
+                <NamedIndividual IRI="#Proc_Purchase_Logistics"/>
+                <Variable IRI="#objective"/>
+            </ObjectPropertyAtom>
+            <ObjectPropertyAtom>
+                <ObjectProperty IRI="#isMeasuredBy"/>
+                <Variable IRI="#objective"/>
+                <Variable IRI="#indicator"/>
+            </ObjectPropertyAtom>
+        </Body>
+        <Head>
+            <BuiltInAtom IRI="http://sqwrl.stanford.edu/ontologies/built-ins/3.4/sqwrl.owl#select">
+                <Variable IRI="#objective"/>
+                <Variable IRI="#indicator"/>
+            </BuiltInAtom>
+        </Head>
+    </DLSafeRule>
+    <DLSafeRule>
+        <Annotation>
+            <AnnotationProperty IRI="http://swrl.stanford.edu/ontologies/3.3/swrla.owl#isRuleEnabled"/>
+            <Literal datatypeIRI="http://www.w3.org/2001/XMLSchema#boolean">true</Literal>
+        </Annotation>
+        <Annotation>
+            <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
+            <Literal></Literal>
+        </Annotation>
+        <Annotation>
+            <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+            <Literal>Cq6</Literal>
+        </Annotation>
+        <Body>
+            <ObjectPropertyAtom>
+                <ObjectProperty IRI="#hasTemporalConstraint"/>
+                <NamedIndividual IRI="#Proc_Purchase_Logistics"/>
+                <Variable IRI="#constraint"/>
+            </ObjectPropertyAtom>
+        </Body>
+        <Head>
+            <BuiltInAtom IRI="http://sqwrl.stanford.edu/ontologies/built-ins/3.4/sqwrl.owl#select">
+                <Variable IRI="#constraint"/>
+            </BuiltInAtom>
+        </Head>
+    </DLSafeRule>
+    <DLSafeRule>
+        <Annotation>
+            <AnnotationProperty IRI="http://swrl.stanford.edu/ontologies/3.3/swrla.owl#isRuleEnabled"/>
+            <Literal datatypeIRI="http://www.w3.org/2001/XMLSchema#boolean">true</Literal>
+        </Annotation>
+        <Annotation>
+            <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
+            <Literal></Literal>
+        </Annotation>
+        <Annotation>
+            <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+            <Literal>Cq7</Literal>
+        </Annotation>
+        <Body>
+            <ObjectPropertyAtom>
+                <ObjectProperty IRI="#isDocumentedBy"/>
+                <NamedIndividual IRI="#Proc_Purchase_Logistics"/>
+                <Variable IRI="#document"/>
+            </ObjectPropertyAtom>
+        </Body>
+        <Head>
+            <BuiltInAtom IRI="http://sqwrl.stanford.edu/ontologies/built-ins/3.4/sqwrl.owl#select">
+                <Variable IRI="#document"/>
+            </BuiltInAtom>
+        </Head>
+    </DLSafeRule>
+    <DLSafeRule>
+        <Annotation>
+            <AnnotationProperty IRI="http://swrl.stanford.edu/ontologies/3.3/swrla.owl#isRuleEnabled"/>
+            <Literal datatypeIRI="http://www.w3.org/2001/XMLSchema#boolean">true</Literal>
+        </Annotation>
+        <Annotation>
+            <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
+            <Literal></Literal>
+        </Annotation>
+        <Annotation>
+            <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+            <Literal>Cq8</Literal>
+        </Annotation>
+        <Body>
+            <ObjectPropertyAtom>
+                <ObjectProperty IRI="#isMonitoredBy"/>
+                <NamedIndividual IRI="#Proc_Purchase_Logistics"/>
+                <Variable IRI="#indicator"/>
+            </ObjectPropertyAtom>
+        </Body>
+        <Head>
+            <BuiltInAtom IRI="http://sqwrl.stanford.edu/ontologies/built-ins/3.4/sqwrl.owl#select">
+                <Variable IRI="#indicator"/>
+            </BuiltInAtom>
+        </Head>
+    </DLSafeRule>
+    <DLSafeRule>
+        <Annotation>
+            <AnnotationProperty IRI="http://swrl.stanford.edu/ontologies/3.3/swrla.owl#isRuleEnabled"/>
+            <Literal datatypeIRI="http://www.w3.org/2001/XMLSchema#boolean">true</Literal>
+        </Annotation>
+        <Annotation>
+            <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
+            <Literal></Literal>
+        </Annotation>
+        <Annotation>
+            <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+            <Literal>Cq5</Literal>
+        </Annotation>
+        <Body>
+            <ObjectPropertyAtom>
+                <ObjectProperty IRI="#isMonitoredBy"/>
+                <NamedIndividual IRI="#Proc_Purchase_Logistics"/>
+                <Variable IRI="#indicator"/>
+            </ObjectPropertyAtom>
+            <DataPropertyAtom>
+                <DataProperty IRI="#hasTargetValue"/>
+                <Variable IRI="#indicator"/>
+                <Variable IRI="#target"/>
+            </DataPropertyAtom>
+            <DataPropertyAtom>
+                <DataProperty IRI="#hasMeasuredValue"/>
+                <Variable IRI="#indicator"/>
+                <Variable IRI="#measured"/>
+            </DataPropertyAtom>
+            <DataPropertyAtom>
+                <DataProperty IRI="#hasUnit"/>
+                <Variable IRI="#indicator"/>
+                <Variable IRI="#unit"/>
+            </DataPropertyAtom>
+        </Body>
+        <Head>
+            <BuiltInAtom IRI="http://sqwrl.stanford.edu/ontologies/built-ins/3.4/sqwrl.owl#select">
+                <Variable IRI="#indicator"/>
+                <Variable IRI="#target"/>
+                <Variable IRI="#measured"/>
+                <Variable IRI="#unit"/>
+            </BuiltInAtom>
+        </Head>
+    </DLSafeRule>
+    <DLSafeRule>
+        <Annotation>
+            <AnnotationProperty IRI="http://swrl.stanford.edu/ontologies/3.3/swrla.owl#isRuleEnabled"/>
+            <Literal datatypeIRI="http://www.w3.org/2001/XMLSchema#boolean">true</Literal>
+        </Annotation>
+        <Annotation>
+            <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
+            <Literal></Literal>
+        </Annotation>
+        <Annotation>
+            <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+            <Literal>Cq10</Literal>
+        </Annotation>
+        <Body>
+            <ObjectPropertyAtom>
+                <ObjectProperty IRI="#uses"/>
+                <NamedIndividual IRI="#Proc_Purchase_Logistics"/>
+                <Variable IRI="#knowledge"/>
+            </ObjectPropertyAtom>
+        </Body>
+        <Head>
+            <BuiltInAtom IRI="http://sqwrl.stanford.edu/ontologies/built-ins/3.4/sqwrl.owl#select">
+                <Variable IRI="#knowledge"/>
+            </BuiltInAtom>
+        </Head>
+    </DLSafeRule>
+</Ontology>
+
+
+
+<!-- Generated by the OWL API (version 4.5.26.2023-07-17T20:34:13Z) https://github.com/owlcs/owlapi -->
+

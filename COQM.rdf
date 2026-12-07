@@ -1,0 +1,2148 @@
+<?xml version="1.0"?>
+<rdf:RDF xmlns="http://www.semanticweb.org/zohraalayani/ontologies/2026/1/coqm#"
+     xml:base="http://www.semanticweb.org/zohraalayani/ontologies/2026/1/coqm"
+     xmlns:owl="http://www.w3.org/2002/07/owl#"
+     xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+     xmlns:xml="http://www.w3.org/XML/1998/namespace"
+     xmlns:xsd="http://www.w3.org/2001/XMLSchema#"
+     xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#"
+     xmlns:swrl="http://www.w3.org/2003/11/swrl#"
+     xmlns:swrla="http://swrl.stanford.edu/ontologies/3.3/swrla.owl#"
+     xmlns:swrlb="http://www.w3.org/2003/11/swrlb#">
+    <owl:Ontology rdf:about="http://www.semanticweb.org/zohraalayani/ontologies/2026/1/coqm">
+        <owl:imports rdf:resource="http://www.loa-cnr.it/ontologies/DOLCE-Lite.owl"/>
+    </owl:Ontology>
+    
+
+
+    <!-- 
+    ///////////////////////////////////////////////////////////////////////////////////////
+    //
+    // Annotation properties
+    //
+    ///////////////////////////////////////////////////////////////////////////////////////
+     -->
+
+    
+
+
+    <!-- http://swrl.stanford.edu/ontologies/3.3/swrla.owl#isRuleEnabled -->
+
+    <owl:AnnotationProperty rdf:about="http://swrl.stanford.edu/ontologies/3.3/swrla.owl#isRuleEnabled"/>
+    
+
+
+    <!-- 
+    ///////////////////////////////////////////////////////////////////////////////////////
+    //
+    // Object Properties
+    //
+    ///////////////////////////////////////////////////////////////////////////////////////
+     -->
+
+    
+
+
+    <!-- http://www.semanticweb.org/zohraalayani/ontologies/2026/1/coqm#affectsMeasurementOf -->
+
+    <owl:ObjectProperty rdf:about="http://www.semanticweb.org/zohraalayani/ontologies/2026/1/coqm#affectsMeasurementOf">
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/zohraalayani/ontologies/2026/1/coqm#Risk"/>
+        <rdfs:range rdf:resource="http://www.semanticweb.org/zohraalayani/ontologies/2026/1/coqm#PerformanceIndicator"/>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/zohraalayani/ontologies/2026/1/coqm#allowsCarryingOut -->
+
+    <owl:ObjectProperty rdf:about="http://www.semanticweb.org/zohraalayani/ontologies/2026/1/coqm#allowsCarryingOut">
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/zohraalayani/ontologies/2026/1/coqm#PhysicalArtefact"/>
+        <rdfs:range rdf:resource="http://www.semanticweb.org/zohraalayani/ontologies/2026/1/coqm#Action"/>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/zohraalayani/ontologies/2026/1/coqm#bears -->
+
+    <owl:ObjectProperty rdf:about="http://www.semanticweb.org/zohraalayani/ontologies/2026/1/coqm#bears">
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/zohraalayani/ontologies/2026/1/coqm#QualityDocument"/>
+        <rdfs:range rdf:resource="http://www.semanticweb.org/zohraalayani/ontologies/2026/1/coqm#Inscription"/>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/zohraalayani/ontologies/2026/1/coqm#bearsCapacityToEnable -->
+
+    <owl:ObjectProperty rdf:about="http://www.semanticweb.org/zohraalayani/ontologies/2026/1/coqm#bearsCapacityToEnable">
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/zohraalayani/ontologies/2026/1/coqm#Resource"/>
+        <rdfs:range rdf:resource="http://www.semanticweb.org/zohraalayani/ontologies/2026/1/coqm#Action"/>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/zohraalayani/ontologies/2026/1/coqm#enablesObjective -->
+
+    <owl:ObjectProperty rdf:about="http://www.semanticweb.org/zohraalayani/ontologies/2026/1/coqm#enablesObjective">
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/zohraalayani/ontologies/2026/1/coqm#Knowledge"/>
+        <rdfs:range rdf:resource="http://www.semanticweb.org/zohraalayani/ontologies/2026/1/coqm#Objective"/>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/zohraalayani/ontologies/2026/1/coqm#expresses -->
+
+    <owl:ObjectProperty rdf:about="http://www.semanticweb.org/zohraalayani/ontologies/2026/1/coqm#expresses">
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/zohraalayani/ontologies/2026/1/coqm#Expression"/>
+        <rdfs:range rdf:resource="http://www.semanticweb.org/zohraalayani/ontologies/2026/1/coqm#QualityDescription"/>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/zohraalayani/ontologies/2026/1/coqm#hasForContent -->
+
+    <owl:ObjectProperty rdf:about="http://www.semanticweb.org/zohraalayani/ontologies/2026/1/coqm#hasForContent">
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/zohraalayani/ontologies/2026/1/coqm#DistalIntention"/>
+        <rdfs:range rdf:resource="http://www.semanticweb.org/zohraalayani/ontologies/2026/1/coqm#Objective"/>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/zohraalayani/ontologies/2026/1/coqm#hasForOpportunity -->
+
+    <owl:ObjectProperty rdf:about="http://www.semanticweb.org/zohraalayani/ontologies/2026/1/coqm#hasForOpportunity">
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/zohraalayani/ontologies/2026/1/coqm#BusinessProcess"/>
+        <rdfs:range rdf:resource="http://www.semanticweb.org/zohraalayani/ontologies/2026/1/coqm#Opportunity"/>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/zohraalayani/ontologies/2026/1/coqm#hasForResult -->
+
+    <owl:ObjectProperty rdf:about="http://www.semanticweb.org/zohraalayani/ontologies/2026/1/coqm#hasForResult">
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/zohraalayani/ontologies/2026/1/coqm#Action"/>
+        <rdfs:range rdf:resource="http://www.semanticweb.org/zohraalayani/ontologies/2026/1/coqm#Knowledge"/>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/zohraalayani/ontologies/2026/1/coqm#hasForRisk -->
+
+    <owl:ObjectProperty rdf:about="http://www.semanticweb.org/zohraalayani/ontologies/2026/1/coqm#hasForRisk">
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/zohraalayani/ontologies/2026/1/coqm#BusinessProcess"/>
+        <rdfs:range rdf:resource="http://www.semanticweb.org/zohraalayani/ontologies/2026/1/coqm#Risk"/>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/zohraalayani/ontologies/2026/1/coqm#hasObjective -->
+
+    <owl:ObjectProperty rdf:about="http://www.semanticweb.org/zohraalayani/ontologies/2026/1/coqm#hasObjective">
+        <owl:inverseOf rdf:resource="http://www.semanticweb.org/zohraalayani/ontologies/2026/1/coqm#isObjectiveOf"/>
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/zohraalayani/ontologies/2026/1/coqm#BusinessProcess"/>
+        <rdfs:range rdf:resource="http://www.semanticweb.org/zohraalayani/ontologies/2026/1/coqm#Objective"/>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/zohraalayani/ontologies/2026/1/coqm#hasTemporalConstraint -->
+
+    <owl:ObjectProperty rdf:about="http://www.semanticweb.org/zohraalayani/ontologies/2026/1/coqm#hasTemporalConstraint">
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/zohraalayani/ontologies/2026/1/coqm#BusinessProcess"/>
+        <rdfs:range rdf:resource="http://www.semanticweb.org/zohraalayani/ontologies/2026/1/coqm#TemporalConstraint"/>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/zohraalayani/ontologies/2026/1/coqm#hasTemporalQuality -->
+
+    <owl:ObjectProperty rdf:about="http://www.semanticweb.org/zohraalayani/ontologies/2026/1/coqm#hasTemporalQuality">
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/zohraalayani/ontologies/2026/1/coqm#BusinessProcess"/>
+        <rdfs:range rdf:resource="http://www.loa-cnr.it/ontologies/DOLCE-Lite.owl#temporal-quality"/>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/zohraalayani/ontologies/2026/1/coqm#indicatesRisk -->
+
+    <owl:ObjectProperty rdf:about="http://www.semanticweb.org/zohraalayani/ontologies/2026/1/coqm#indicatesRisk">
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/zohraalayani/ontologies/2026/1/coqm#PerformanceIndicator"/>
+        <rdfs:range rdf:resource="http://www.semanticweb.org/zohraalayani/ontologies/2026/1/coqm#Risk"/>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/zohraalayani/ontologies/2026/1/coqm#isControlledBy -->
+
+    <owl:ObjectProperty rdf:about="http://www.semanticweb.org/zohraalayani/ontologies/2026/1/coqm#isControlledBy">
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/zohraalayani/ontologies/2026/1/coqm#BusinessProcess"/>
+        <rdfs:range rdf:resource="http://www.semanticweb.org/zohraalayani/ontologies/2026/1/coqm#DistalIntention"/>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/zohraalayani/ontologies/2026/1/coqm#isDocumentedBy -->
+
+    <owl:ObjectProperty rdf:about="http://www.semanticweb.org/zohraalayani/ontologies/2026/1/coqm#isDocumentedBy">
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/zohraalayani/ontologies/2026/1/coqm#BusinessProcess"/>
+        <rdfs:range rdf:resource="http://www.semanticweb.org/zohraalayani/ontologies/2026/1/coqm#QualityDocument"/>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/zohraalayani/ontologies/2026/1/coqm#isEvaluatedBy -->
+
+    <owl:ObjectProperty rdf:about="http://www.semanticweb.org/zohraalayani/ontologies/2026/1/coqm#isEvaluatedBy">
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/zohraalayani/ontologies/2026/1/coqm#Risk"/>
+        <rdfs:range rdf:resource="http://www.semanticweb.org/zohraalayani/ontologies/2026/1/coqm#PerformanceIndicator"/>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/zohraalayani/ontologies/2026/1/coqm#isMeasuredBy -->
+
+    <owl:ObjectProperty rdf:about="http://www.semanticweb.org/zohraalayani/ontologies/2026/1/coqm#isMeasuredBy">
+        <owl:inverseOf rdf:resource="http://www.semanticweb.org/zohraalayani/ontologies/2026/1/coqm#measures"/>
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/zohraalayani/ontologies/2026/1/coqm#Objective"/>
+        <rdfs:range rdf:resource="http://www.semanticweb.org/zohraalayani/ontologies/2026/1/coqm#PerformanceIndicator"/>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/zohraalayani/ontologies/2026/1/coqm#isMonitoredBy -->
+
+    <owl:ObjectProperty rdf:about="http://www.semanticweb.org/zohraalayani/ontologies/2026/1/coqm#isMonitoredBy">
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/zohraalayani/ontologies/2026/1/coqm#BusinessProcess"/>
+        <rdfs:range rdf:resource="http://www.semanticweb.org/zohraalayani/ontologies/2026/1/coqm#PerformanceIndicator"/>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/zohraalayani/ontologies/2026/1/coqm#isObjectiveOf -->
+
+    <owl:ObjectProperty rdf:about="http://www.semanticweb.org/zohraalayani/ontologies/2026/1/coqm#isObjectiveOf">
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/zohraalayani/ontologies/2026/1/coqm#Objective"/>
+        <rdfs:range rdf:resource="http://www.semanticweb.org/zohraalayani/ontologies/2026/1/coqm#BusinessProcess"/>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/zohraalayani/ontologies/2026/1/coqm#isTemporalQualityOf -->
+
+    <owl:ObjectProperty rdf:about="http://www.semanticweb.org/zohraalayani/ontologies/2026/1/coqm#isTemporalQualityOf">
+        <rdfs:domain rdf:resource="http://www.loa-cnr.it/ontologies/DOLCE-Lite.owl#temporal-quality"/>
+        <rdfs:range rdf:resource="http://www.semanticweb.org/zohraalayani/ontologies/2026/1/coqm#BusinessProcess"/>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/zohraalayani/ontologies/2026/1/coqm#isUsedByProcess -->
+
+    <owl:ObjectProperty rdf:about="http://www.semanticweb.org/zohraalayani/ontologies/2026/1/coqm#isUsedByProcess">
+        <owl:inverseOf rdf:resource="http://www.semanticweb.org/zohraalayani/ontologies/2026/1/coqm#usesResource"/>
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/zohraalayani/ontologies/2026/1/coqm#Resource"/>
+        <rdfs:range rdf:resource="http://www.semanticweb.org/zohraalayani/ontologies/2026/1/coqm#BusinessProcess"/>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/zohraalayani/ontologies/2026/1/coqm#measures -->
+
+    <owl:ObjectProperty rdf:about="http://www.semanticweb.org/zohraalayani/ontologies/2026/1/coqm#measures">
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/zohraalayani/ontologies/2026/1/coqm#PerformanceIndicator"/>
+        <rdfs:range rdf:resource="http://www.semanticweb.org/zohraalayani/ontologies/2026/1/coqm#Objective"/>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/zohraalayani/ontologies/2026/1/coqm#refersTo -->
+
+    <owl:ObjectProperty rdf:about="http://www.semanticweb.org/zohraalayani/ontologies/2026/1/coqm#refersTo">
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/zohraalayani/ontologies/2026/1/coqm#TemporalConstraint"/>
+        <rdfs:range rdf:resource="http://www.loa-cnr.it/ontologies/DOLCE-Lite.owl#temporal-region"/>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/zohraalayani/ontologies/2026/1/coqm#refersToQuality -->
+
+    <owl:ObjectProperty rdf:about="http://www.semanticweb.org/zohraalayani/ontologies/2026/1/coqm#refersToQuality">
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/zohraalayani/ontologies/2026/1/coqm#PerformanceIndicator"/>
+        <rdfs:range rdf:resource="http://www.loa-cnr.it/ontologies/DOLCE-Lite.owl#quality"/>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/zohraalayani/ontologies/2026/1/coqm#supportsProcess -->
+
+    <owl:ObjectProperty rdf:about="http://www.semanticweb.org/zohraalayani/ontologies/2026/1/coqm#supportsProcess">
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/zohraalayani/ontologies/2026/1/coqm#Knowledge"/>
+        <rdfs:range rdf:resource="http://www.semanticweb.org/zohraalayani/ontologies/2026/1/coqm#BusinessProcess"/>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/zohraalayani/ontologies/2026/1/coqm#uses -->
+
+    <owl:ObjectProperty rdf:about="http://www.semanticweb.org/zohraalayani/ontologies/2026/1/coqm#uses">
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/zohraalayani/ontologies/2026/1/coqm#Action"/>
+        <rdfs:range rdf:resource="http://www.semanticweb.org/zohraalayani/ontologies/2026/1/coqm#Knowledge"/>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/zohraalayani/ontologies/2026/1/coqm#usesResource -->
+
+    <owl:ObjectProperty rdf:about="http://www.semanticweb.org/zohraalayani/ontologies/2026/1/coqm#usesResource">
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/zohraalayani/ontologies/2026/1/coqm#BusinessProcess"/>
+        <rdfs:range rdf:resource="http://www.semanticweb.org/zohraalayani/ontologies/2026/1/coqm#Resource"/>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- 
+    ///////////////////////////////////////////////////////////////////////////////////////
+    //
+    // Data properties
+    //
+    ///////////////////////////////////////////////////////////////////////////////////////
+     -->
+
+    
+
+
+    <!-- http://www.semanticweb.org/zohraalayani/ontologies/2026/1/coqm#hasMeasuredValue -->
+
+    <owl:DatatypeProperty rdf:about="http://www.semanticweb.org/zohraalayani/ontologies/2026/1/coqm#hasMeasuredValue">
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/zohraalayani/ontologies/2026/1/coqm#PerformanceIndicator"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#decimal"/>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/zohraalayani/ontologies/2026/1/coqm#hasTargetValue -->
+
+    <owl:DatatypeProperty rdf:about="http://www.semanticweb.org/zohraalayani/ontologies/2026/1/coqm#hasTargetValue">
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/zohraalayani/ontologies/2026/1/coqm#PerformanceIndicator"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#decimal"/>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/zohraalayani/ontologies/2026/1/coqm#hasUnit -->
+
+    <owl:DatatypeProperty rdf:about="http://www.semanticweb.org/zohraalayani/ontologies/2026/1/coqm#hasUnit">
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/zohraalayani/ontologies/2026/1/coqm#PerformanceIndicator"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/zohraalayani/ontologies/2026/1/coqm#hasValue -->
+
+    <owl:DatatypeProperty rdf:about="http://www.semanticweb.org/zohraalayani/ontologies/2026/1/coqm#hasValue"/>
+    
+
+
+    <!-- 
+    ///////////////////////////////////////////////////////////////////////////////////////
+    //
+    // Classes
+    //
+    ///////////////////////////////////////////////////////////////////////////////////////
+     -->
+
+    
+
+
+    <!-- http://www.loa-cnr.it/ontologies/DOLCE-Lite.owl#abstract-quality -->
+
+    <owl:Class rdf:about="http://www.loa-cnr.it/ontologies/DOLCE-Lite.owl#abstract-quality"/>
+    
+
+
+    <!-- http://www.loa-cnr.it/ontologies/DOLCE-Lite.owl#accomplishment -->
+
+    <owl:Class rdf:about="http://www.loa-cnr.it/ontologies/DOLCE-Lite.owl#accomplishment">
+        <rdfs:subClassOf rdf:resource="http://www.loa-cnr.it/ontologies/DOLCE-Lite.owl#particular"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.loa-cnr.it/ontologies/DOLCE-Lite.owl#endurant -->
+
+    <owl:Class rdf:about="http://www.loa-cnr.it/ontologies/DOLCE-Lite.owl#endurant"/>
+    
+
+
+    <!-- http://www.loa-cnr.it/ontologies/DOLCE-Lite.owl#event -->
+
+    <owl:Class rdf:about="http://www.loa-cnr.it/ontologies/DOLCE-Lite.owl#event"/>
+    
+
+
+    <!-- http://www.loa-cnr.it/ontologies/DOLCE-Lite.owl#particular -->
+
+    <owl:Class rdf:about="http://www.loa-cnr.it/ontologies/DOLCE-Lite.owl#particular"/>
+    
+
+
+    <!-- http://www.loa-cnr.it/ontologies/DOLCE-Lite.owl#physical-quality -->
+
+    <owl:Class rdf:about="http://www.loa-cnr.it/ontologies/DOLCE-Lite.owl#physical-quality"/>
+    
+
+
+    <!-- http://www.loa-cnr.it/ontologies/DOLCE-Lite.owl#quale -->
+
+    <owl:Class rdf:about="http://www.loa-cnr.it/ontologies/DOLCE-Lite.owl#quale">
+        <rdfs:subClassOf rdf:resource="http://www.loa-cnr.it/ontologies/DOLCE-Lite.owl#quality-space"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.loa-cnr.it/ontologies/DOLCE-Lite.owl#quality -->
+
+    <owl:Class rdf:about="http://www.loa-cnr.it/ontologies/DOLCE-Lite.owl#quality"/>
+    
+
+
+    <!-- http://www.loa-cnr.it/ontologies/DOLCE-Lite.owl#quality-space -->
+
+    <owl:Class rdf:about="http://www.loa-cnr.it/ontologies/DOLCE-Lite.owl#quality-space"/>
+    
+
+
+    <!-- http://www.loa-cnr.it/ontologies/DOLCE-Lite.owl#state -->
+
+    <owl:Class rdf:about="http://www.loa-cnr.it/ontologies/DOLCE-Lite.owl#state"/>
+    
+
+
+    <!-- http://www.loa-cnr.it/ontologies/DOLCE-Lite.owl#temporal-quality -->
+
+    <owl:Class rdf:about="http://www.loa-cnr.it/ontologies/DOLCE-Lite.owl#temporal-quality"/>
+    
+
+
+    <!-- http://www.loa-cnr.it/ontologies/DOLCE-Lite.owl#temporal-region -->
+
+    <owl:Class rdf:about="http://www.loa-cnr.it/ontologies/DOLCE-Lite.owl#temporal-region"/>
+    
+
+
+    <!-- http://www.semanticweb.org/zohraalayani/ontologies/2026/1/coqm#AbsenceConstraint -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/zohraalayani/ontologies/2026/1/coqm#AbsenceConstraint">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/zohraalayani/ontologies/2026/1/coqm#IntraActivityTemporalConstraint"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/zohraalayani/ontologies/2026/1/coqm#AbsenceDependency -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/zohraalayani/ontologies/2026/1/coqm#AbsenceDependency">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/zohraalayani/ontologies/2026/1/coqm#InterActivityTemporalConstraint"/>
+        <owl:disjointWith rdf:resource="http://www.semanticweb.org/zohraalayani/ontologies/2026/1/coqm#TemporalDependency"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/zohraalayani/ontologies/2026/1/coqm#Action -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/zohraalayani/ontologies/2026/1/coqm#Action">
+        <rdfs:subClassOf rdf:resource="http://www.loa-cnr.it/ontologies/DOLCE-Lite.owl#accomplishment"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/zohraalayani/ontologies/2026/1/coqm#ActionOfCollective -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/zohraalayani/ontologies/2026/1/coqm#ActionOfCollective">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/zohraalayani/ontologies/2026/1/coqm#Action"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/zohraalayani/ontologies/2026/1/coqm#ActionOfOrganization -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/zohraalayani/ontologies/2026/1/coqm#ActionOfOrganization">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/zohraalayani/ontologies/2026/1/coqm#ActionOfCollective"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/zohraalayani/ontologies/2026/1/coqm#AgentiveEntity -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/zohraalayani/ontologies/2026/1/coqm#AgentiveEntity">
+        <rdfs:subClassOf rdf:resource="http://www.loa-cnr.it/ontologies/DOLCE-Lite.owl#endurant"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/zohraalayani/ontologies/2026/1/coqm#Building -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/zohraalayani/ontologies/2026/1/coqm#Building">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/zohraalayani/ontologies/2026/1/coqm#Infrastructure"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/zohraalayani/ontologies/2026/1/coqm#BusinessProcess -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/zohraalayani/ontologies/2026/1/coqm#BusinessProcess">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/zohraalayani/ontologies/2026/1/coqm#ActionOfOrganization"/>
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/zohraalayani/ontologies/2026/1/coqm#CulminatedProcess"/>
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/zohraalayani/ontologies/2026/1/coqm#DeliberateAction"/>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://www.semanticweb.org/zohraalayani/ontologies/2026/1/coqm#isControlledBy"/>
+                <owl:someValuesFrom rdf:resource="http://www.semanticweb.org/zohraalayani/ontologies/2026/1/coqm#DistalIntention"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/zohraalayani/ontologies/2026/1/coqm#Capacity -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/zohraalayani/ontologies/2026/1/coqm#Capacity">
+        <rdfs:subClassOf rdf:resource="http://www.loa-cnr.it/ontologies/DOLCE-Lite.owl#state"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/zohraalayani/ontologies/2026/1/coqm#CardinalityConstraint -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/zohraalayani/ontologies/2026/1/coqm#CardinalityConstraint">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/zohraalayani/ontologies/2026/1/coqm#IntraActivityTemporalConstraint"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/zohraalayani/ontologies/2026/1/coqm#CollectiveKnowledge -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/zohraalayani/ontologies/2026/1/coqm#CollectiveKnowledge">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/zohraalayani/ontologies/2026/1/coqm#Knowledge"/>
+        <owl:disjointWith rdf:resource="http://www.semanticweb.org/zohraalayani/ontologies/2026/1/coqm#IndividualKnowledge"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/zohraalayani/ontologies/2026/1/coqm#CollectiveObjective -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/zohraalayani/ontologies/2026/1/coqm#CollectiveObjective">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/zohraalayani/ontologies/2026/1/coqm#Objective"/>
+        <owl:disjointWith rdf:resource="http://www.semanticweb.org/zohraalayani/ontologies/2026/1/coqm#IndividualObjective"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/zohraalayani/ontologies/2026/1/coqm#CommunicationNetwork -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/zohraalayani/ontologies/2026/1/coqm#CommunicationNetwork">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/zohraalayani/ontologies/2026/1/coqm#ICT"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/zohraalayani/ontologies/2026/1/coqm#CoreProcess -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/zohraalayani/ontologies/2026/1/coqm#CoreProcess">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/zohraalayani/ontologies/2026/1/coqm#BusinessProcess"/>
+        <owl:disjointWith rdf:resource="http://www.semanticweb.org/zohraalayani/ontologies/2026/1/coqm#ManagementProcess"/>
+        <owl:disjointWith rdf:resource="http://www.semanticweb.org/zohraalayani/ontologies/2026/1/coqm#SupportProcess"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/zohraalayani/ontologies/2026/1/coqm#CrucialKnowledge -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/zohraalayani/ontologies/2026/1/coqm#CrucialKnowledge">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/zohraalayani/ontologies/2026/1/coqm#Knowledge"/>
+        <owl:disjointWith rdf:resource="http://www.semanticweb.org/zohraalayani/ontologies/2026/1/coqm#NonCrucialKnowledge"/>
+        <owl:disjointWith rdf:resource="http://www.semanticweb.org/zohraalayani/ontologies/2026/1/coqm#PotentiallyCrucialKnowledge"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/zohraalayani/ontologies/2026/1/coqm#CulminatedProcess -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/zohraalayani/ontologies/2026/1/coqm#CulminatedProcess">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/zohraalayani/ontologies/2026/1/coqm#Action"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/zohraalayani/ontologies/2026/1/coqm#DateLimit -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/zohraalayani/ontologies/2026/1/coqm#DateLimit">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/zohraalayani/ontologies/2026/1/coqm#IntraActivityTemporalConstraint"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/zohraalayani/ontologies/2026/1/coqm#DeadlineExpiryEvent -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/zohraalayani/ontologies/2026/1/coqm#DeadlineExpiryEvent">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/zohraalayani/ontologies/2026/1/coqm#TemporalEvent"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/zohraalayani/ontologies/2026/1/coqm#DeadlineOfMessageExchange -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/zohraalayani/ontologies/2026/1/coqm#DeadlineOfMessageExchange">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/zohraalayani/ontologies/2026/1/coqm#InterProcessTemporalConstraint"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/zohraalayani/ontologies/2026/1/coqm#DeliberateAction -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/zohraalayani/ontologies/2026/1/coqm#DeliberateAction">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/zohraalayani/ontologies/2026/1/coqm#Action"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/zohraalayani/ontologies/2026/1/coqm#Description -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/zohraalayani/ontologies/2026/1/coqm#Description"/>
+    
+
+
+    <!-- http://www.semanticweb.org/zohraalayani/ontologies/2026/1/coqm#DesignDocument -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/zohraalayani/ontologies/2026/1/coqm#DesignDocument">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/zohraalayani/ontologies/2026/1/coqm#Documentation"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/zohraalayani/ontologies/2026/1/coqm#DistalIntention -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/zohraalayani/ontologies/2026/1/coqm#DistalIntention">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/zohraalayani/ontologies/2026/1/coqm#Intention"/>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://www.semanticweb.org/zohraalayani/ontologies/2026/1/coqm#hasForContent"/>
+                <owl:someValuesFrom rdf:resource="http://www.semanticweb.org/zohraalayani/ontologies/2026/1/coqm#Objective"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/zohraalayani/ontologies/2026/1/coqm#Documentation -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/zohraalayani/ontologies/2026/1/coqm#Documentation">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/zohraalayani/ontologies/2026/1/coqm#QualityDocument"/>
+        <owl:disjointWith rdf:resource="http://www.semanticweb.org/zohraalayani/ontologies/2026/1/coqm#Record"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/zohraalayani/ontologies/2026/1/coqm#Duration -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/zohraalayani/ontologies/2026/1/coqm#Duration">
+        <rdfs:subClassOf rdf:resource="http://www.loa-cnr.it/ontologies/DOLCE-Lite.owl#temporal-quality"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/zohraalayani/ontologies/2026/1/coqm#Equipment -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/zohraalayani/ontologies/2026/1/coqm#Equipment">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/zohraalayani/ontologies/2026/1/coqm#Infrastructure"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/zohraalayani/ontologies/2026/1/coqm#ExplicitableKnowledge -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/zohraalayani/ontologies/2026/1/coqm#ExplicitableKnowledge">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/zohraalayani/ontologies/2026/1/coqm#Knowledge"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/zohraalayani/ontologies/2026/1/coqm#ExplicitedKnowledge -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/zohraalayani/ontologies/2026/1/coqm#ExplicitedKnowledge">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/zohraalayani/ontologies/2026/1/coqm#Knowledge"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/zohraalayani/ontologies/2026/1/coqm#Expression -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/zohraalayani/ontologies/2026/1/coqm#Expression">
+        <rdfs:subClassOf rdf:resource="http://www.loa-cnr.it/ontologies/DOLCE-Lite.owl#endurant"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/zohraalayani/ontologies/2026/1/coqm#ExternalKnowledge -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/zohraalayani/ontologies/2026/1/coqm#ExternalKnowledge">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/zohraalayani/ontologies/2026/1/coqm#Knowledge"/>
+        <owl:disjointWith rdf:resource="http://www.semanticweb.org/zohraalayani/ontologies/2026/1/coqm#InternalKnowledge"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/zohraalayani/ontologies/2026/1/coqm#ExternalProcess -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/zohraalayani/ontologies/2026/1/coqm#ExternalProcess">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/zohraalayani/ontologies/2026/1/coqm#BusinessProcess"/>
+        <owl:disjointWith rdf:resource="http://www.semanticweb.org/zohraalayani/ontologies/2026/1/coqm#InternalProcess"/>
+        <owl:disjointWith rdf:resource="http://www.semanticweb.org/zohraalayani/ontologies/2026/1/coqm#PartialExternalProcess"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/zohraalayani/ontologies/2026/1/coqm#ExternalRisk -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/zohraalayani/ontologies/2026/1/coqm#ExternalRisk">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/zohraalayani/ontologies/2026/1/coqm#Risk"/>
+        <owl:disjointWith rdf:resource="http://www.semanticweb.org/zohraalayani/ontologies/2026/1/coqm#InternalRisk"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/zohraalayani/ontologies/2026/1/coqm#FinancialRisk -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/zohraalayani/ontologies/2026/1/coqm#FinancialRisk">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/zohraalayani/ontologies/2026/1/coqm#Risk"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/zohraalayani/ontologies/2026/1/coqm#FlexibleTimeConstraint -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/zohraalayani/ontologies/2026/1/coqm#FlexibleTimeConstraint">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/zohraalayani/ontologies/2026/1/coqm#InterActivityTemporalConstraint"/>
+        <owl:disjointWith rdf:resource="http://www.semanticweb.org/zohraalayani/ontologies/2026/1/coqm#InflexibleTimeConstraint"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/zohraalayani/ontologies/2026/1/coqm#HumanResource -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/zohraalayani/ontologies/2026/1/coqm#HumanResource">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/zohraalayani/ontologies/2026/1/coqm#AgentiveEntity"/>
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/zohraalayani/ontologies/2026/1/coqm#MaterialResource"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/zohraalayani/ontologies/2026/1/coqm#ICT -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/zohraalayani/ontologies/2026/1/coqm#ICT">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/zohraalayani/ontologies/2026/1/coqm#Infrastructure"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/zohraalayani/ontologies/2026/1/coqm#ImmaterialResource -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/zohraalayani/ontologies/2026/1/coqm#ImmaterialResource">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/zohraalayani/ontologies/2026/1/coqm#Resource"/>
+        <owl:disjointWith rdf:resource="http://www.semanticweb.org/zohraalayani/ontologies/2026/1/coqm#MaterialResource"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/zohraalayani/ontologies/2026/1/coqm#IndividualKnowledge -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/zohraalayani/ontologies/2026/1/coqm#IndividualKnowledge">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/zohraalayani/ontologies/2026/1/coqm#Knowledge"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/zohraalayani/ontologies/2026/1/coqm#IndividualObjective -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/zohraalayani/ontologies/2026/1/coqm#IndividualObjective">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/zohraalayani/ontologies/2026/1/coqm#Objective"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/zohraalayani/ontologies/2026/1/coqm#InflexibleTimeConstraint -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/zohraalayani/ontologies/2026/1/coqm#InflexibleTimeConstraint">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/zohraalayani/ontologies/2026/1/coqm#InterActivityTemporalConstraint"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/zohraalayani/ontologies/2026/1/coqm#InformationSystem -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/zohraalayani/ontologies/2026/1/coqm#InformationSystem">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/zohraalayani/ontologies/2026/1/coqm#ICT"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/zohraalayani/ontologies/2026/1/coqm#Infrastructure -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/zohraalayani/ontologies/2026/1/coqm#Infrastructure">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/zohraalayani/ontologies/2026/1/coqm#MaterialResource"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/zohraalayani/ontologies/2026/1/coqm#Inscription -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/zohraalayani/ontologies/2026/1/coqm#Inscription">
+        <rdfs:subClassOf rdf:resource="http://www.loa-cnr.it/ontologies/DOLCE-Lite.owl#endurant"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/zohraalayani/ontologies/2026/1/coqm#InstructionalDescription -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/zohraalayani/ontologies/2026/1/coqm#InstructionalDescription">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/zohraalayani/ontologies/2026/1/coqm#Description"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/zohraalayani/ontologies/2026/1/coqm#Intention -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/zohraalayani/ontologies/2026/1/coqm#Intention">
+        <rdfs:subClassOf rdf:resource="http://www.loa-cnr.it/ontologies/DOLCE-Lite.owl#accomplishment"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/zohraalayani/ontologies/2026/1/coqm#InterActivityTemporalConstraint -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/zohraalayani/ontologies/2026/1/coqm#InterActivityTemporalConstraint">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/zohraalayani/ontologies/2026/1/coqm#TemporalConstraint"/>
+        <owl:disjointWith rdf:resource="http://www.semanticweb.org/zohraalayani/ontologies/2026/1/coqm#InterProcessTemporalConstraint"/>
+        <owl:disjointWith rdf:resource="http://www.semanticweb.org/zohraalayani/ontologies/2026/1/coqm#IntraActivityTemporalConstraint"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/zohraalayani/ontologies/2026/1/coqm#InterProcessTemporalConstraint -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/zohraalayani/ontologies/2026/1/coqm#InterProcessTemporalConstraint">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/zohraalayani/ontologies/2026/1/coqm#TemporalConstraint"/>
+        <owl:disjointWith rdf:resource="http://www.semanticweb.org/zohraalayani/ontologies/2026/1/coqm#IntraActivityTemporalConstraint"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/zohraalayani/ontologies/2026/1/coqm#InternalKnowledge -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/zohraalayani/ontologies/2026/1/coqm#InternalKnowledge">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/zohraalayani/ontologies/2026/1/coqm#Knowledge"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/zohraalayani/ontologies/2026/1/coqm#InternalProcess -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/zohraalayani/ontologies/2026/1/coqm#InternalProcess">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/zohraalayani/ontologies/2026/1/coqm#BusinessProcess"/>
+        <owl:disjointWith rdf:resource="http://www.semanticweb.org/zohraalayani/ontologies/2026/1/coqm#PartialExternalProcess"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/zohraalayani/ontologies/2026/1/coqm#InternalRisk -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/zohraalayani/ontologies/2026/1/coqm#InternalRisk">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/zohraalayani/ontologies/2026/1/coqm#Risk"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/zohraalayani/ontologies/2026/1/coqm#IntraActivityTemporalConstraint -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/zohraalayani/ontologies/2026/1/coqm#IntraActivityTemporalConstraint">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/zohraalayani/ontologies/2026/1/coqm#TemporalConstraint"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/zohraalayani/ontologies/2026/1/coqm#Knowledge -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/zohraalayani/ontologies/2026/1/coqm#Knowledge">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/zohraalayani/ontologies/2026/1/coqm#Capacity"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/zohraalayani/ontologies/2026/1/coqm#KnowledgeExpression -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/zohraalayani/ontologies/2026/1/coqm#KnowledgeExpression">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/zohraalayani/ontologies/2026/1/coqm#Knowledge"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/zohraalayani/ontologies/2026/1/coqm#KnowledgeIntensiveProcess -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/zohraalayani/ontologies/2026/1/coqm#KnowledgeIntensiveProcess">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/zohraalayani/ontologies/2026/1/coqm#BusinessProcess"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/zohraalayani/ontologies/2026/1/coqm#KnowledgeOfOrganization -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/zohraalayani/ontologies/2026/1/coqm#KnowledgeOfOrganization">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/zohraalayani/ontologies/2026/1/coqm#CollectiveKnowledge"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/zohraalayani/ontologies/2026/1/coqm#LegalRequirement -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/zohraalayani/ontologies/2026/1/coqm#LegalRequirement">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/zohraalayani/ontologies/2026/1/coqm#QualityDescription"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/zohraalayani/ontologies/2026/1/coqm#ManagementProcess -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/zohraalayani/ontologies/2026/1/coqm#ManagementProcess">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/zohraalayani/ontologies/2026/1/coqm#BusinessProcess"/>
+        <owl:disjointWith rdf:resource="http://www.semanticweb.org/zohraalayani/ontologies/2026/1/coqm#SupportProcess"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/zohraalayani/ontologies/2026/1/coqm#MaterialResource -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/zohraalayani/ontologies/2026/1/coqm#MaterialResource">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/zohraalayani/ontologies/2026/1/coqm#Resource"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/zohraalayani/ontologies/2026/1/coqm#MonitoringAndMeasuringResource -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/zohraalayani/ontologies/2026/1/coqm#MonitoringAndMeasuringResource">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/zohraalayani/ontologies/2026/1/coqm#MaterialResource"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/zohraalayani/ontologies/2026/1/coqm#NonCrucialKnowledge -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/zohraalayani/ontologies/2026/1/coqm#NonCrucialKnowledge">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/zohraalayani/ontologies/2026/1/coqm#Knowledge"/>
+        <owl:disjointWith rdf:resource="http://www.semanticweb.org/zohraalayani/ontologies/2026/1/coqm#PotentiallyCrucialKnowledge"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/zohraalayani/ontologies/2026/1/coqm#Norm -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/zohraalayani/ontologies/2026/1/coqm#Norm">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/zohraalayani/ontologies/2026/1/coqm#QualityDescription"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/zohraalayani/ontologies/2026/1/coqm#Objective -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/zohraalayani/ontologies/2026/1/coqm#Objective">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/zohraalayani/ontologies/2026/1/coqm#Proposition"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/zohraalayani/ontologies/2026/1/coqm#OperationalIndicator -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/zohraalayani/ontologies/2026/1/coqm#OperationalIndicator">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/zohraalayani/ontologies/2026/1/coqm#PerformanceIndicator"/>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://www.semanticweb.org/zohraalayani/ontologies/2026/1/coqm#measures"/>
+                <owl:allValuesFrom rdf:resource="http://www.semanticweb.org/zohraalayani/ontologies/2026/1/coqm#OperationalProcess"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <owl:disjointWith rdf:resource="http://www.semanticweb.org/zohraalayani/ontologies/2026/1/coqm#StrategicIndicator"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/zohraalayani/ontologies/2026/1/coqm#OperationalKnowledge -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/zohraalayani/ontologies/2026/1/coqm#OperationalKnowledge">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/zohraalayani/ontologies/2026/1/coqm#Knowledge"/>
+        <owl:disjointWith rdf:resource="http://www.semanticweb.org/zohraalayani/ontologies/2026/1/coqm#StrategicKnowledge"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/zohraalayani/ontologies/2026/1/coqm#OperationalObjective -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/zohraalayani/ontologies/2026/1/coqm#OperationalObjective">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/zohraalayani/ontologies/2026/1/coqm#OrganizationalObjective"/>
+        <owl:disjointWith rdf:resource="http://www.semanticweb.org/zohraalayani/ontologies/2026/1/coqm#StrategicObjective"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/zohraalayani/ontologies/2026/1/coqm#OperationalProcess -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/zohraalayani/ontologies/2026/1/coqm#OperationalProcess">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/zohraalayani/ontologies/2026/1/coqm#BusinessProcess"/>
+        <owl:disjointWith rdf:resource="http://www.semanticweb.org/zohraalayani/ontologies/2026/1/coqm#StrategicProcess"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/zohraalayani/ontologies/2026/1/coqm#OperationalRisk -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/zohraalayani/ontologies/2026/1/coqm#OperationalRisk">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/zohraalayani/ontologies/2026/1/coqm#Risk"/>
+        <owl:disjointWith rdf:resource="http://www.semanticweb.org/zohraalayani/ontologies/2026/1/coqm#StrategicRisk"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/zohraalayani/ontologies/2026/1/coqm#Opportunity -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/zohraalayani/ontologies/2026/1/coqm#Opportunity">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/zohraalayani/ontologies/2026/1/coqm#Description"/>
+        <owl:disjointWith rdf:resource="http://www.semanticweb.org/zohraalayani/ontologies/2026/1/coqm#Risk"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/zohraalayani/ontologies/2026/1/coqm#OrganizationalKnowledge -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/zohraalayani/ontologies/2026/1/coqm#OrganizationalKnowledge">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/zohraalayani/ontologies/2026/1/coqm#CollectiveKnowledge"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/zohraalayani/ontologies/2026/1/coqm#OrganizationalObjective -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/zohraalayani/ontologies/2026/1/coqm#OrganizationalObjective">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/zohraalayani/ontologies/2026/1/coqm#CollectiveObjective"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/zohraalayani/ontologies/2026/1/coqm#PartialExternalProcess -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/zohraalayani/ontologies/2026/1/coqm#PartialExternalProcess">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/zohraalayani/ontologies/2026/1/coqm#BusinessProcess"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/zohraalayani/ontologies/2026/1/coqm#PerformanceIndicator -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/zohraalayani/ontologies/2026/1/coqm#PerformanceIndicator">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/zohraalayani/ontologies/2026/1/coqm#Description"/>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://www.semanticweb.org/zohraalayani/ontologies/2026/1/coqm#refersToQuality"/>
+                <owl:someValuesFrom rdf:resource="http://www.loa-cnr.it/ontologies/DOLCE-Lite.owl#quality"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/zohraalayani/ontologies/2026/1/coqm#PhysicalArtefact -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/zohraalayani/ontologies/2026/1/coqm#PhysicalArtefact">
+        <rdfs:subClassOf rdf:resource="http://www.loa-cnr.it/ontologies/DOLCE-Lite.owl#endurant"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/zohraalayani/ontologies/2026/1/coqm#PhysicalKnowledgeSupport -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/zohraalayani/ontologies/2026/1/coqm#PhysicalKnowledgeSupport">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/zohraalayani/ontologies/2026/1/coqm#PhysicalSupport"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/zohraalayani/ontologies/2026/1/coqm#PhysicalSupport -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/zohraalayani/ontologies/2026/1/coqm#PhysicalSupport">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/zohraalayani/ontologies/2026/1/coqm#PhysicalArtefact"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/zohraalayani/ontologies/2026/1/coqm#PotentiallyCrucialKnowledge -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/zohraalayani/ontologies/2026/1/coqm#PotentiallyCrucialKnowledge">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/zohraalayani/ontologies/2026/1/coqm#Knowledge"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/zohraalayani/ontologies/2026/1/coqm#Proposition -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/zohraalayani/ontologies/2026/1/coqm#Proposition">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/zohraalayani/ontologies/2026/1/coqm#Description"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/zohraalayani/ontologies/2026/1/coqm#QualitativeIndicator -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/zohraalayani/ontologies/2026/1/coqm#QualitativeIndicator">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/zohraalayani/ontologies/2026/1/coqm#PerformanceIndicator"/>
+        <owl:disjointWith rdf:resource="http://www.semanticweb.org/zohraalayani/ontologies/2026/1/coqm#QuantitativeIndicator"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/zohraalayani/ontologies/2026/1/coqm#QualityArtefact -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/zohraalayani/ontologies/2026/1/coqm#QualityArtefact"/>
+    
+
+
+    <!-- http://www.semanticweb.org/zohraalayani/ontologies/2026/1/coqm#QualityDescription -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/zohraalayani/ontologies/2026/1/coqm#QualityDescription">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/zohraalayani/ontologies/2026/1/coqm#InstructionalDescription"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/zohraalayani/ontologies/2026/1/coqm#QualityDocument -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/zohraalayani/ontologies/2026/1/coqm#QualityDocument">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/zohraalayani/ontologies/2026/1/coqm#PhysicalSupport"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/zohraalayani/ontologies/2026/1/coqm#QualityIndicator -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/zohraalayani/ontologies/2026/1/coqm#QualityIndicator">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/zohraalayani/ontologies/2026/1/coqm#PerformanceIndicator"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/zohraalayani/ontologies/2026/1/coqm#QualityInformationSystem -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/zohraalayani/ontologies/2026/1/coqm#QualityInformationSystem"/>
+    
+
+
+    <!-- http://www.semanticweb.org/zohraalayani/ontologies/2026/1/coqm#QualityObjective -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/zohraalayani/ontologies/2026/1/coqm#QualityObjective">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/zohraalayani/ontologies/2026/1/coqm#OrganizationalObjective"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/zohraalayani/ontologies/2026/1/coqm#QualityPlan -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/zohraalayani/ontologies/2026/1/coqm#QualityPlan">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/zohraalayani/ontologies/2026/1/coqm#Documentation"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/zohraalayani/ontologies/2026/1/coqm#QuantitativeIndicator -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/zohraalayani/ontologies/2026/1/coqm#QuantitativeIndicator">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/zohraalayani/ontologies/2026/1/coqm#PerformanceIndicator"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/zohraalayani/ontologies/2026/1/coqm#Record -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/zohraalayani/ontologies/2026/1/coqm#Record">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/zohraalayani/ontologies/2026/1/coqm#QualityDocument"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/zohraalayani/ontologies/2026/1/coqm#RecurringEvent -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/zohraalayani/ontologies/2026/1/coqm#RecurringEvent">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/zohraalayani/ontologies/2026/1/coqm#TemporalEvent"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/zohraalayani/ontologies/2026/1/coqm#RegulatoryRequirement -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/zohraalayani/ontologies/2026/1/coqm#RegulatoryRequirement">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/zohraalayani/ontologies/2026/1/coqm#QualityDescription"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/zohraalayani/ontologies/2026/1/coqm#Resource -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/zohraalayani/ontologies/2026/1/coqm#Resource">
+        <rdfs:subClassOf rdf:resource="http://www.loa-cnr.it/ontologies/DOLCE-Lite.owl#endurant"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/zohraalayani/ontologies/2026/1/coqm#Risk -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/zohraalayani/ontologies/2026/1/coqm#Risk">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/zohraalayani/ontologies/2026/1/coqm#Description"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/zohraalayani/ontologies/2026/1/coqm#ScheduledEvent -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/zohraalayani/ontologies/2026/1/coqm#ScheduledEvent">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/zohraalayani/ontologies/2026/1/coqm#TemporalEvent"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/zohraalayani/ontologies/2026/1/coqm#SensitiveBusinessProcess -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/zohraalayani/ontologies/2026/1/coqm#SensitiveBusinessProcess">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/zohraalayani/ontologies/2026/1/coqm#BusinessProcess"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/zohraalayani/ontologies/2026/1/coqm#Software -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/zohraalayani/ontologies/2026/1/coqm#Software">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/zohraalayani/ontologies/2026/1/coqm#ImmaterialResource"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/zohraalayani/ontologies/2026/1/coqm#SpecificPeriod -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/zohraalayani/ontologies/2026/1/coqm#SpecificPeriod">
+        <rdfs:subClassOf rdf:resource="http://www.loa-cnr.it/ontologies/DOLCE-Lite.owl#temporal-region"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/zohraalayani/ontologies/2026/1/coqm#SpecificationDocument -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/zohraalayani/ontologies/2026/1/coqm#SpecificationDocument">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/zohraalayani/ontologies/2026/1/coqm#Documentation"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/zohraalayani/ontologies/2026/1/coqm#StartEndTimeConstraint -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/zohraalayani/ontologies/2026/1/coqm#StartEndTimeConstraint">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/zohraalayani/ontologies/2026/1/coqm#IntraActivityTemporalConstraint"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/zohraalayani/ontologies/2026/1/coqm#StrategicIndicator -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/zohraalayani/ontologies/2026/1/coqm#StrategicIndicator">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/zohraalayani/ontologies/2026/1/coqm#PerformanceIndicator"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/zohraalayani/ontologies/2026/1/coqm#StrategicKnowledge -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/zohraalayani/ontologies/2026/1/coqm#StrategicKnowledge">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/zohraalayani/ontologies/2026/1/coqm#Knowledge"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/zohraalayani/ontologies/2026/1/coqm#StrategicObjective -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/zohraalayani/ontologies/2026/1/coqm#StrategicObjective">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/zohraalayani/ontologies/2026/1/coqm#OrganizationalObjective"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/zohraalayani/ontologies/2026/1/coqm#StrategicProcess -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/zohraalayani/ontologies/2026/1/coqm#StrategicProcess">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/zohraalayani/ontologies/2026/1/coqm#BusinessProcess"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/zohraalayani/ontologies/2026/1/coqm#StrategicRisk -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/zohraalayani/ontologies/2026/1/coqm#StrategicRisk">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/zohraalayani/ontologies/2026/1/coqm#Risk"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/zohraalayani/ontologies/2026/1/coqm#SupportProcess -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/zohraalayani/ontologies/2026/1/coqm#SupportProcess">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/zohraalayani/ontologies/2026/1/coqm#BusinessProcess"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/zohraalayani/ontologies/2026/1/coqm#TacitKnowledge -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/zohraalayani/ontologies/2026/1/coqm#TacitKnowledge">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/zohraalayani/ontologies/2026/1/coqm#Knowledge"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/zohraalayani/ontologies/2026/1/coqm#TemporalConstraint -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/zohraalayani/ontologies/2026/1/coqm#TemporalConstraint">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/zohraalayani/ontologies/2026/1/coqm#InstructionalDescription"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/zohraalayani/ontologies/2026/1/coqm#TemporalDependency -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/zohraalayani/ontologies/2026/1/coqm#TemporalDependency">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/zohraalayani/ontologies/2026/1/coqm#InterActivityTemporalConstraint"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/zohraalayani/ontologies/2026/1/coqm#TemporalEvent -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/zohraalayani/ontologies/2026/1/coqm#TemporalEvent">
+        <rdfs:subClassOf rdf:resource="http://www.loa-cnr.it/ontologies/DOLCE-Lite.owl#event"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/zohraalayani/ontologies/2026/1/coqm#TimeCycle -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/zohraalayani/ontologies/2026/1/coqm#TimeCycle">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/zohraalayani/ontologies/2026/1/coqm#IntraActivityTemporalConstraint"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/zohraalayani/ontologies/2026/1/coqm#TimeDate -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/zohraalayani/ontologies/2026/1/coqm#TimeDate">
+        <rdfs:subClassOf rdf:resource="http://www.loa-cnr.it/ontologies/DOLCE-Lite.owl#temporal-region"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/zohraalayani/ontologies/2026/1/coqm#TransportMeans -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/zohraalayani/ontologies/2026/1/coqm#TransportMeans">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/zohraalayani/ontologies/2026/1/coqm#Infrastructure"/>
+    </owl:Class>
+    
+
+
+    <!-- 
+    ///////////////////////////////////////////////////////////////////////////////////////
+    //
+    // Individuals
+    //
+    ///////////////////////////////////////////////////////////////////////////////////////
+     -->
+
+    
+
+
+    <!-- http://www.semanticweb.org/zohraalayani/ontologies/2026/1/coqm#Doc_Goods_Receipt -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/zohraalayani/ontologies/2026/1/coqm#Doc_Goods_Receipt">
+        <rdf:type rdf:resource="http://www.semanticweb.org/zohraalayani/ontologies/2026/1/coqm#QualityDocument"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/zohraalayani/ontologies/2026/1/coqm#Doc_Inventory_Record -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/zohraalayani/ontologies/2026/1/coqm#Doc_Inventory_Record">
+        <rdf:type rdf:resource="http://www.semanticweb.org/zohraalayani/ontologies/2026/1/coqm#QualityDocument"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/zohraalayani/ontologies/2026/1/coqm#Doc_Purchase_Order -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/zohraalayani/ontologies/2026/1/coqm#Doc_Purchase_Order">
+        <rdf:type rdf:resource="http://www.semanticweb.org/zohraalayani/ontologies/2026/1/coqm#QualityDocument"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/zohraalayani/ontologies/2026/1/coqm#Doc_Purchase_Request -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/zohraalayani/ontologies/2026/1/coqm#Doc_Purchase_Request">
+        <rdf:type rdf:resource="http://www.semanticweb.org/zohraalayani/ontologies/2026/1/coqm#QualityDocument"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/zohraalayani/ontologies/2026/1/coqm#Doc_Quotation_Request -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/zohraalayani/ontologies/2026/1/coqm#Doc_Quotation_Request">
+        <rdf:type rdf:resource="http://www.semanticweb.org/zohraalayani/ontologies/2026/1/coqm#QualityDocument"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/zohraalayani/ontologies/2026/1/coqm#Doc_Supplier_List -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/zohraalayani/ontologies/2026/1/coqm#Doc_Supplier_List">
+        <rdf:type rdf:resource="http://www.semanticweb.org/zohraalayani/ontologies/2026/1/coqm#QualityDocument"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/zohraalayani/ontologies/2026/1/coqm#KPI_Delivery_Time -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/zohraalayani/ontologies/2026/1/coqm#KPI_Delivery_Time">
+        <rdf:type rdf:resource="http://www.semanticweb.org/zohraalayani/ontologies/2026/1/coqm#PerformanceIndicator"/>
+        <hasUnit>day</hasUnit>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/zohraalayani/ontologies/2026/1/coqm#KPI_Number_Complaints -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/zohraalayani/ontologies/2026/1/coqm#KPI_Number_Complaints">
+        <rdf:type rdf:resource="http://www.semanticweb.org/zohraalayani/ontologies/2026/1/coqm#PerformanceIndicator"/>
+        <hasTargetValue rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">0</hasTargetValue>
+        <hasUnit>count</hasUnit>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/zohraalayani/ontologies/2026/1/coqm#KPI_Purchase_Cost -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/zohraalayani/ontologies/2026/1/coqm#KPI_Purchase_Cost">
+        <rdf:type rdf:resource="http://www.semanticweb.org/zohraalayani/ontologies/2026/1/coqm#PerformanceIndicator"/>
+        <hasUnit>TND</hasUnit>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/zohraalayani/ontologies/2026/1/coqm#KPI_Satisfaction_Rate -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/zohraalayani/ontologies/2026/1/coqm#KPI_Satisfaction_Rate">
+        <rdf:type rdf:resource="http://www.semanticweb.org/zohraalayani/ontologies/2026/1/coqm#PerformanceIndicator"/>
+        <hasUnit>%</hasUnit>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/zohraalayani/ontologies/2026/1/coqm#KPI_Transport_Cost -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/zohraalayani/ontologies/2026/1/coqm#KPI_Transport_Cost">
+        <rdf:type rdf:resource="http://www.semanticweb.org/zohraalayani/ontologies/2026/1/coqm#PerformanceIndicator"/>
+        <hasUnit>TND</hasUnit>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/zohraalayani/ontologies/2026/1/coqm#KPI_Validation_Time_Level1 -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/zohraalayani/ontologies/2026/1/coqm#KPI_Validation_Time_Level1">
+        <rdf:type rdf:resource="http://www.semanticweb.org/zohraalayani/ontologies/2026/1/coqm#PerformanceIndicator"/>
+        <hasMeasuredValue rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">0.75</hasMeasuredValue>
+        <hasTargetValue rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">1</hasTargetValue>
+        <hasUnit>day</hasUnit>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/zohraalayani/ontologies/2026/1/coqm#KPI_Validation_Time_Level2 -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/zohraalayani/ontologies/2026/1/coqm#KPI_Validation_Time_Level2">
+        <rdf:type rdf:resource="http://www.semanticweb.org/zohraalayani/ontologies/2026/1/coqm#PerformanceIndicator"/>
+        <hasMeasuredValue rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">1.5</hasMeasuredValue>
+        <hasTargetValue rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">2</hasTargetValue>
+        <hasUnit>day</hasUnit>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/zohraalayani/ontologies/2026/1/coqm#Know_IT_Equipment_Specifications -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/zohraalayani/ontologies/2026/1/coqm#Know_IT_Equipment_Specifications">
+        <rdf:type rdf:resource="http://www.semanticweb.org/zohraalayani/ontologies/2026/1/coqm#Knowledge"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/zohraalayani/ontologies/2026/1/coqm#Know_Purchase_Regulatory_Requirements -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/zohraalayani/ontologies/2026/1/coqm#Know_Purchase_Regulatory_Requirements">
+        <rdf:type rdf:resource="http://www.semanticweb.org/zohraalayani/ontologies/2026/1/coqm#Knowledge"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/zohraalayani/ontologies/2026/1/coqm#Know_Purchase_Validation_Rules -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/zohraalayani/ontologies/2026/1/coqm#Know_Purchase_Validation_Rules">
+        <rdf:type rdf:resource="http://www.semanticweb.org/zohraalayani/ontologies/2026/1/coqm#Knowledge"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/zohraalayani/ontologies/2026/1/coqm#Know_Supplier_Consultation_Rules -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/zohraalayani/ontologies/2026/1/coqm#Know_Supplier_Consultation_Rules">
+        <rdf:type rdf:resource="http://www.semanticweb.org/zohraalayani/ontologies/2026/1/coqm#Knowledge"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/zohraalayani/ontologies/2026/1/coqm#Obj_OnTime_Delivery -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/zohraalayani/ontologies/2026/1/coqm#Obj_OnTime_Delivery">
+        <rdf:type rdf:resource="http://www.semanticweb.org/zohraalayani/ontologies/2026/1/coqm#Objective"/>
+        <isMeasuredBy rdf:resource="http://www.semanticweb.org/zohraalayani/ontologies/2026/1/coqm#KPI_Delivery_Time"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/zohraalayani/ontologies/2026/1/coqm#Obj_Optimize_Supplier_Selection -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/zohraalayani/ontologies/2026/1/coqm#Obj_Optimize_Supplier_Selection">
+        <rdf:type rdf:resource="http://www.semanticweb.org/zohraalayani/ontologies/2026/1/coqm#Objective"/>
+        <isMeasuredBy rdf:resource="http://www.semanticweb.org/zohraalayani/ontologies/2026/1/coqm#KPI_Purchase_Cost"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/zohraalayani/ontologies/2026/1/coqm#Proc_Purchase_Logistics -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/zohraalayani/ontologies/2026/1/coqm#Proc_Purchase_Logistics">
+        <rdf:type rdf:resource="http://www.semanticweb.org/zohraalayani/ontologies/2026/1/coqm#BusinessProcess"/>
+        <hasForRisk rdf:resource="http://www.semanticweb.org/zohraalayani/ontologies/2026/1/coqm#Risk_Procurement_Delay"/>
+        <hasForRisk rdf:resource="http://www.semanticweb.org/zohraalayani/ontologies/2026/1/coqm#Risk_Project_Delay"/>
+        <hasForRisk rdf:resource="http://www.semanticweb.org/zohraalayani/ontologies/2026/1/coqm#Risk_Purchase_Validation_Delay"/>
+        <hasForRisk rdf:resource="http://www.semanticweb.org/zohraalayani/ontologies/2026/1/coqm#Risk_Reputation_Damage"/>
+        <hasObjective rdf:resource="http://www.semanticweb.org/zohraalayani/ontologies/2026/1/coqm#Obj_OnTime_Delivery"/>
+        <hasObjective rdf:resource="http://www.semanticweb.org/zohraalayani/ontologies/2026/1/coqm#Obj_Optimize_Supplier_Selection"/>
+        <hasTemporalConstraint rdf:resource="http://www.semanticweb.org/zohraalayani/ontologies/2026/1/coqm#TD_Max_Validation_L1_1Day"/>
+        <hasTemporalConstraint rdf:resource="http://www.semanticweb.org/zohraalayani/ontologies/2026/1/coqm#TD_Max_Validation_L2_2Days"/>
+        <isDocumentedBy rdf:resource="http://www.semanticweb.org/zohraalayani/ontologies/2026/1/coqm#Doc_Goods_Receipt"/>
+        <isDocumentedBy rdf:resource="http://www.semanticweb.org/zohraalayani/ontologies/2026/1/coqm#Doc_Inventory_Record"/>
+        <isDocumentedBy rdf:resource="http://www.semanticweb.org/zohraalayani/ontologies/2026/1/coqm#Doc_Purchase_Order"/>
+        <isDocumentedBy rdf:resource="http://www.semanticweb.org/zohraalayani/ontologies/2026/1/coqm#Doc_Purchase_Request"/>
+        <isDocumentedBy rdf:resource="http://www.semanticweb.org/zohraalayani/ontologies/2026/1/coqm#Doc_Quotation_Request"/>
+        <isDocumentedBy rdf:resource="http://www.semanticweb.org/zohraalayani/ontologies/2026/1/coqm#Doc_Supplier_List"/>
+        <isMonitoredBy rdf:resource="http://www.semanticweb.org/zohraalayani/ontologies/2026/1/coqm#KPI_Delivery_Time"/>
+        <isMonitoredBy rdf:resource="http://www.semanticweb.org/zohraalayani/ontologies/2026/1/coqm#KPI_Number_Complaints"/>
+        <isMonitoredBy rdf:resource="http://www.semanticweb.org/zohraalayani/ontologies/2026/1/coqm#KPI_Purchase_Cost"/>
+        <isMonitoredBy rdf:resource="http://www.semanticweb.org/zohraalayani/ontologies/2026/1/coqm#KPI_Satisfaction_Rate"/>
+        <isMonitoredBy rdf:resource="http://www.semanticweb.org/zohraalayani/ontologies/2026/1/coqm#KPI_Transport_Cost"/>
+        <isMonitoredBy rdf:resource="http://www.semanticweb.org/zohraalayani/ontologies/2026/1/coqm#KPI_Validation_Time_Level1"/>
+        <isMonitoredBy rdf:resource="http://www.semanticweb.org/zohraalayani/ontologies/2026/1/coqm#KPI_Validation_Time_Level2"/>
+        <uses rdf:resource="http://www.semanticweb.org/zohraalayani/ontologies/2026/1/coqm#Know_IT_Equipment_Specifications"/>
+        <uses rdf:resource="http://www.semanticweb.org/zohraalayani/ontologies/2026/1/coqm#Know_Purchase_Regulatory_Requirements"/>
+        <uses rdf:resource="http://www.semanticweb.org/zohraalayani/ontologies/2026/1/coqm#Know_Purchase_Validation_Rules"/>
+        <uses rdf:resource="http://www.semanticweb.org/zohraalayani/ontologies/2026/1/coqm#Know_Supplier_Consultation_Rules"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/zohraalayani/ontologies/2026/1/coqm#Res_Department_Manager -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/zohraalayani/ontologies/2026/1/coqm#Res_Department_Manager">
+        <rdf:type rdf:resource="http://www.semanticweb.org/zohraalayani/ontologies/2026/1/coqm#HumanResource"/>
+        <bearsCapacityToEnable rdf:resource="http://www.semanticweb.org/zohraalayani/ontologies/2026/1/coqm#Proc_Purchase_Logistics"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/zohraalayani/ontologies/2026/1/coqm#Res_General_Manager -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/zohraalayani/ontologies/2026/1/coqm#Res_General_Manager">
+        <rdf:type rdf:resource="http://www.semanticweb.org/zohraalayani/ontologies/2026/1/coqm#HumanResource"/>
+        <bearsCapacityToEnable rdf:resource="http://www.semanticweb.org/zohraalayani/ontologies/2026/1/coqm#Proc_Purchase_Logistics"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/zohraalayani/ontologies/2026/1/coqm#Res_IT_Equipment_Requester -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/zohraalayani/ontologies/2026/1/coqm#Res_IT_Equipment_Requester">
+        <rdf:type rdf:resource="http://www.semanticweb.org/zohraalayani/ontologies/2026/1/coqm#HumanResource"/>
+        <bearsCapacityToEnable rdf:resource="http://www.semanticweb.org/zohraalayani/ontologies/2026/1/coqm#Proc_Purchase_Logistics"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/zohraalayani/ontologies/2026/1/coqm#Res_Infrastructure_Manager -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/zohraalayani/ontologies/2026/1/coqm#Res_Infrastructure_Manager">
+        <rdf:type rdf:resource="http://www.semanticweb.org/zohraalayani/ontologies/2026/1/coqm#HumanResource"/>
+        <bearsCapacityToEnable rdf:resource="http://www.semanticweb.org/zohraalayani/ontologies/2026/1/coqm#Proc_Purchase_Logistics"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/zohraalayani/ontologies/2026/1/coqm#Res_Purchasing_Manager -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/zohraalayani/ontologies/2026/1/coqm#Res_Purchasing_Manager">
+        <rdf:type rdf:resource="http://www.semanticweb.org/zohraalayani/ontologies/2026/1/coqm#HumanResource"/>
+        <bearsCapacityToEnable rdf:resource="http://www.semanticweb.org/zohraalayani/ontologies/2026/1/coqm#Proc_Purchase_Logistics"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/zohraalayani/ontologies/2026/1/coqm#Res_Supplies_Requester -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/zohraalayani/ontologies/2026/1/coqm#Res_Supplies_Requester">
+        <rdf:type rdf:resource="http://www.semanticweb.org/zohraalayani/ontologies/2026/1/coqm#HumanResource"/>
+        <bearsCapacityToEnable rdf:resource="http://www.semanticweb.org/zohraalayani/ontologies/2026/1/coqm#Proc_Purchase_Logistics"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/zohraalayani/ontologies/2026/1/coqm#Risk_Procurement_Delay -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/zohraalayani/ontologies/2026/1/coqm#Risk_Procurement_Delay">
+        <rdf:type rdf:resource="http://www.semanticweb.org/zohraalayani/ontologies/2026/1/coqm#ExternalRisk"/>
+        <rdf:type rdf:resource="http://www.semanticweb.org/zohraalayani/ontologies/2026/1/coqm#Risk"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/zohraalayani/ontologies/2026/1/coqm#Risk_Project_Delay -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/zohraalayani/ontologies/2026/1/coqm#Risk_Project_Delay">
+        <rdf:type rdf:resource="http://www.semanticweb.org/zohraalayani/ontologies/2026/1/coqm#ExternalRisk"/>
+        <rdf:type rdf:resource="http://www.semanticweb.org/zohraalayani/ontologies/2026/1/coqm#Risk"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/zohraalayani/ontologies/2026/1/coqm#Risk_Purchase_Validation_Delay -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/zohraalayani/ontologies/2026/1/coqm#Risk_Purchase_Validation_Delay">
+        <rdf:type rdf:resource="http://www.semanticweb.org/zohraalayani/ontologies/2026/1/coqm#InternalRisk"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/zohraalayani/ontologies/2026/1/coqm#Risk_Reputation_Damage -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/zohraalayani/ontologies/2026/1/coqm#Risk_Reputation_Damage">
+        <rdf:type rdf:resource="http://www.semanticweb.org/zohraalayani/ontologies/2026/1/coqm#ExternalRisk"/>
+        <rdf:type rdf:resource="http://www.semanticweb.org/zohraalayani/ontologies/2026/1/coqm#Risk"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/zohraalayani/ontologies/2026/1/coqm#TD_Max_Validation_L1_1Day -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/zohraalayani/ontologies/2026/1/coqm#TD_Max_Validation_L1_1Day">
+        <rdf:type rdf:resource="http://www.semanticweb.org/zohraalayani/ontologies/2026/1/coqm#TemporalConstraint"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/zohraalayani/ontologies/2026/1/coqm#TD_Max_Validation_L2_2Days -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/zohraalayani/ontologies/2026/1/coqm#TD_Max_Validation_L2_2Days">
+        <rdf:type rdf:resource="http://www.semanticweb.org/zohraalayani/ontologies/2026/1/coqm#TemporalConstraint"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- 
+    ///////////////////////////////////////////////////////////////////////////////////////
+    //
+    // Rules
+    //
+    ///////////////////////////////////////////////////////////////////////////////////////
+     -->
+
+    <rdf:Description rdf:about="http://www.semanticweb.org/zohraalayani/ontologies/2026/1/coqm#risk">
+        <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#Variable"/>
+    </rdf:Description>
+    <rdf:Description rdf:about="http://www.semanticweb.org/zohraalayani/ontologies/2026/1/coqm#resource">
+        <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#Variable"/>
+    </rdf:Description>
+    <rdf:Description rdf:about="http://www.semanticweb.org/zohraalayani/ontologies/2026/1/coqm#objective">
+        <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#Variable"/>
+    </rdf:Description>
+    <rdf:Description rdf:about="http://www.semanticweb.org/zohraalayani/ontologies/2026/1/coqm#indicator">
+        <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#Variable"/>
+    </rdf:Description>
+    <rdf:Description rdf:about="http://www.semanticweb.org/zohraalayani/ontologies/2026/1/coqm#constraint">
+        <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#Variable"/>
+    </rdf:Description>
+    <rdf:Description rdf:about="http://www.semanticweb.org/zohraalayani/ontologies/2026/1/coqm#document">
+        <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#Variable"/>
+    </rdf:Description>
+    <rdf:Description rdf:about="http://www.semanticweb.org/zohraalayani/ontologies/2026/1/coqm#target">
+        <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#Variable"/>
+    </rdf:Description>
+    <rdf:Description rdf:about="http://www.semanticweb.org/zohraalayani/ontologies/2026/1/coqm#measured">
+        <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#Variable"/>
+    </rdf:Description>
+    <rdf:Description rdf:about="http://www.semanticweb.org/zohraalayani/ontologies/2026/1/coqm#unit">
+        <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#Variable"/>
+    </rdf:Description>
+    <rdf:Description rdf:about="http://www.semanticweb.org/zohraalayani/ontologies/2026/1/coqm#knowledge">
+        <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#Variable"/>
+    </rdf:Description>
+    <rdf:Description>
+        <swrla:isRuleEnabled rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">true</swrla:isRuleEnabled>
+        <rdfs:comment></rdfs:comment>
+        <rdfs:label>Cq9</rdfs:label>
+        <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#Imp"/>
+        <swrl:body>
+            <rdf:Description>
+                <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#AtomList"/>
+                <rdf:first>
+                    <rdf:Description>
+                        <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#ClassAtom"/>
+                        <swrl:classPredicate rdf:resource="http://www.semanticweb.org/zohraalayani/ontologies/2026/1/coqm#Resource"/>
+                        <swrl:argument1 rdf:resource="http://www.semanticweb.org/zohraalayani/ontologies/2026/1/coqm#resource"/>
+                    </rdf:Description>
+                </rdf:first>
+                <rdf:rest>
+                    <rdf:Description>
+                        <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#AtomList"/>
+                        <rdf:first>
+                            <rdf:Description>
+                                <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#IndividualPropertyAtom"/>
+                                <swrl:propertyPredicate rdf:resource="http://www.semanticweb.org/zohraalayani/ontologies/2026/1/coqm#bearsCapacityToEnable"/>
+                                <swrl:argument1 rdf:resource="http://www.semanticweb.org/zohraalayani/ontologies/2026/1/coqm#resource"/>
+                                <swrl:argument2 rdf:resource="http://www.semanticweb.org/zohraalayani/ontologies/2026/1/coqm#Proc_Purchase_Logistics"/>
+                            </rdf:Description>
+                        </rdf:first>
+                        <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+                    </rdf:Description>
+                </rdf:rest>
+            </rdf:Description>
+        </swrl:body>
+        <swrl:head>
+            <rdf:Description>
+                <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#AtomList"/>
+                <rdf:first>
+                    <rdf:Description>
+                        <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#BuiltinAtom"/>
+                        <swrl:builtin rdf:resource="http://sqwrl.stanford.edu/ontologies/built-ins/3.4/sqwrl.owl#select"/>
+                        <swrl:arguments rdf:parseType="Collection">
+                            <rdf:Description rdf:about="http://www.semanticweb.org/zohraalayani/ontologies/2026/1/coqm#resource"/>
+                        </swrl:arguments>
+                    </rdf:Description>
+                </rdf:first>
+                <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+            </rdf:Description>
+        </swrl:head>
+    </rdf:Description>
+    <rdf:Description>
+        <swrla:isRuleEnabled rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">true</swrla:isRuleEnabled>
+        <rdfs:comment></rdfs:comment>
+        <rdfs:label>Cq2</rdfs:label>
+        <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#Imp"/>
+        <swrl:body>
+            <rdf:Description>
+                <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#AtomList"/>
+                <rdf:first>
+                    <rdf:Description>
+                        <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#IndividualPropertyAtom"/>
+                        <swrl:propertyPredicate rdf:resource="http://www.semanticweb.org/zohraalayani/ontologies/2026/1/coqm#hasForRisk"/>
+                        <swrl:argument1 rdf:resource="http://www.semanticweb.org/zohraalayani/ontologies/2026/1/coqm#Proc_Purchase_Logistics"/>
+                        <swrl:argument2 rdf:resource="http://www.semanticweb.org/zohraalayani/ontologies/2026/1/coqm#risk"/>
+                    </rdf:Description>
+                </rdf:first>
+                <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+            </rdf:Description>
+        </swrl:body>
+        <swrl:head>
+            <rdf:Description>
+                <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#AtomList"/>
+                <rdf:first>
+                    <rdf:Description>
+                        <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#BuiltinAtom"/>
+                        <swrl:builtin rdf:resource="http://sqwrl.stanford.edu/ontologies/built-ins/3.4/sqwrl.owl#select"/>
+                        <swrl:arguments rdf:parseType="Collection">
+                            <rdf:Description rdf:about="http://www.semanticweb.org/zohraalayani/ontologies/2026/1/coqm#risk"/>
+                        </swrl:arguments>
+                    </rdf:Description>
+                </rdf:first>
+                <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+            </rdf:Description>
+        </swrl:head>
+    </rdf:Description>
+    <rdf:Description>
+        <swrla:isRuleEnabled rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">true</swrla:isRuleEnabled>
+        <rdfs:comment></rdfs:comment>
+        <rdfs:label>Cq1</rdfs:label>
+        <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#Imp"/>
+        <swrl:body>
+            <rdf:Description>
+                <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#AtomList"/>
+                <rdf:first>
+                    <rdf:Description>
+                        <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#IndividualPropertyAtom"/>
+                        <swrl:propertyPredicate rdf:resource="http://www.semanticweb.org/zohraalayani/ontologies/2026/1/coqm#hasObjective"/>
+                        <swrl:argument1 rdf:resource="http://www.semanticweb.org/zohraalayani/ontologies/2026/1/coqm#Proc_Purchase_Logistics"/>
+                        <swrl:argument2 rdf:resource="http://www.semanticweb.org/zohraalayani/ontologies/2026/1/coqm#objective"/>
+                    </rdf:Description>
+                </rdf:first>
+                <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+            </rdf:Description>
+        </swrl:body>
+        <swrl:head>
+            <rdf:Description>
+                <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#AtomList"/>
+                <rdf:first>
+                    <rdf:Description>
+                        <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#BuiltinAtom"/>
+                        <swrl:builtin rdf:resource="http://sqwrl.stanford.edu/ontologies/built-ins/3.4/sqwrl.owl#select"/>
+                        <swrl:arguments rdf:parseType="Collection">
+                            <rdf:Description rdf:about="http://www.semanticweb.org/zohraalayani/ontologies/2026/1/coqm#objective"/>
+                        </swrl:arguments>
+                    </rdf:Description>
+                </rdf:first>
+                <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+            </rdf:Description>
+        </swrl:head>
+    </rdf:Description>
+    <rdf:Description>
+        <swrla:isRuleEnabled rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">true</swrla:isRuleEnabled>
+        <rdfs:comment></rdfs:comment>
+        <rdfs:label>Cq4</rdfs:label>
+        <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#Imp"/>
+        <swrl:body>
+            <rdf:Description>
+                <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#AtomList"/>
+                <rdf:first>
+                    <rdf:Description>
+                        <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#IndividualPropertyAtom"/>
+                        <swrl:propertyPredicate rdf:resource="http://www.semanticweb.org/zohraalayani/ontologies/2026/1/coqm#hasObjective"/>
+                        <swrl:argument1 rdf:resource="http://www.semanticweb.org/zohraalayani/ontologies/2026/1/coqm#Proc_Purchase_Logistics"/>
+                        <swrl:argument2 rdf:resource="http://www.semanticweb.org/zohraalayani/ontologies/2026/1/coqm#objective"/>
+                    </rdf:Description>
+                </rdf:first>
+                <rdf:rest>
+                    <rdf:Description>
+                        <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#AtomList"/>
+                        <rdf:first>
+                            <rdf:Description>
+                                <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#IndividualPropertyAtom"/>
+                                <swrl:propertyPredicate rdf:resource="http://www.semanticweb.org/zohraalayani/ontologies/2026/1/coqm#isMeasuredBy"/>
+                                <swrl:argument1 rdf:resource="http://www.semanticweb.org/zohraalayani/ontologies/2026/1/coqm#objective"/>
+                                <swrl:argument2 rdf:resource="http://www.semanticweb.org/zohraalayani/ontologies/2026/1/coqm#indicator"/>
+                            </rdf:Description>
+                        </rdf:first>
+                        <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+                    </rdf:Description>
+                </rdf:rest>
+            </rdf:Description>
+        </swrl:body>
+        <swrl:head>
+            <rdf:Description>
+                <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#AtomList"/>
+                <rdf:first>
+                    <rdf:Description>
+                        <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#BuiltinAtom"/>
+                        <swrl:builtin rdf:resource="http://sqwrl.stanford.edu/ontologies/built-ins/3.4/sqwrl.owl#select"/>
+                        <swrl:arguments rdf:parseType="Collection">
+                            <rdf:Description rdf:about="http://www.semanticweb.org/zohraalayani/ontologies/2026/1/coqm#objective"/>
+                            <rdf:Description rdf:about="http://www.semanticweb.org/zohraalayani/ontologies/2026/1/coqm#indicator"/>
+                        </swrl:arguments>
+                    </rdf:Description>
+                </rdf:first>
+                <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+            </rdf:Description>
+        </swrl:head>
+    </rdf:Description>
+    <rdf:Description>
+        <swrla:isRuleEnabled rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">true</swrla:isRuleEnabled>
+        <rdfs:comment></rdfs:comment>
+        <rdfs:label>Cq6</rdfs:label>
+        <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#Imp"/>
+        <swrl:body>
+            <rdf:Description>
+                <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#AtomList"/>
+                <rdf:first>
+                    <rdf:Description>
+                        <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#IndividualPropertyAtom"/>
+                        <swrl:propertyPredicate rdf:resource="http://www.semanticweb.org/zohraalayani/ontologies/2026/1/coqm#hasTemporalConstraint"/>
+                        <swrl:argument1 rdf:resource="http://www.semanticweb.org/zohraalayani/ontologies/2026/1/coqm#Proc_Purchase_Logistics"/>
+                        <swrl:argument2 rdf:resource="http://www.semanticweb.org/zohraalayani/ontologies/2026/1/coqm#constraint"/>
+                    </rdf:Description>
+                </rdf:first>
+                <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+            </rdf:Description>
+        </swrl:body>
+        <swrl:head>
+            <rdf:Description>
+                <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#AtomList"/>
+                <rdf:first>
+                    <rdf:Description>
+                        <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#BuiltinAtom"/>
+                        <swrl:builtin rdf:resource="http://sqwrl.stanford.edu/ontologies/built-ins/3.4/sqwrl.owl#select"/>
+                        <swrl:arguments rdf:parseType="Collection">
+                            <rdf:Description rdf:about="http://www.semanticweb.org/zohraalayani/ontologies/2026/1/coqm#constraint"/>
+                        </swrl:arguments>
+                    </rdf:Description>
+                </rdf:first>
+                <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+            </rdf:Description>
+        </swrl:head>
+    </rdf:Description>
+    <rdf:Description>
+        <swrla:isRuleEnabled rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">true</swrla:isRuleEnabled>
+        <rdfs:comment></rdfs:comment>
+        <rdfs:label>Cq7</rdfs:label>
+        <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#Imp"/>
+        <swrl:body>
+            <rdf:Description>
+                <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#AtomList"/>
+                <rdf:first>
+                    <rdf:Description>
+                        <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#IndividualPropertyAtom"/>
+                        <swrl:propertyPredicate rdf:resource="http://www.semanticweb.org/zohraalayani/ontologies/2026/1/coqm#isDocumentedBy"/>
+                        <swrl:argument1 rdf:resource="http://www.semanticweb.org/zohraalayani/ontologies/2026/1/coqm#Proc_Purchase_Logistics"/>
+                        <swrl:argument2 rdf:resource="http://www.semanticweb.org/zohraalayani/ontologies/2026/1/coqm#document"/>
+                    </rdf:Description>
+                </rdf:first>
+                <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+            </rdf:Description>
+        </swrl:body>
+        <swrl:head>
+            <rdf:Description>
+                <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#AtomList"/>
+                <rdf:first>
+                    <rdf:Description>
+                        <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#BuiltinAtom"/>
+                        <swrl:builtin rdf:resource="http://sqwrl.stanford.edu/ontologies/built-ins/3.4/sqwrl.owl#select"/>
+                        <swrl:arguments rdf:parseType="Collection">
+                            <rdf:Description rdf:about="http://www.semanticweb.org/zohraalayani/ontologies/2026/1/coqm#document"/>
+                        </swrl:arguments>
+                    </rdf:Description>
+                </rdf:first>
+                <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+            </rdf:Description>
+        </swrl:head>
+    </rdf:Description>
+    <rdf:Description>
+        <swrla:isRuleEnabled rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">true</swrla:isRuleEnabled>
+        <rdfs:comment></rdfs:comment>
+        <rdfs:label>Cq3</rdfs:label>
+        <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#Imp"/>
+        <swrl:body>
+            <rdf:Description>
+                <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#AtomList"/>
+                <rdf:first>
+                    <rdf:Description>
+                        <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#IndividualPropertyAtom"/>
+                        <swrl:propertyPredicate rdf:resource="http://www.semanticweb.org/zohraalayani/ontologies/2026/1/coqm#hasForRisk"/>
+                        <swrl:argument1 rdf:resource="http://www.semanticweb.org/zohraalayani/ontologies/2026/1/coqm#Proc_Purchase_Logistics"/>
+                        <swrl:argument2 rdf:resource="http://www.semanticweb.org/zohraalayani/ontologies/2026/1/coqm#risk"/>
+                    </rdf:Description>
+                </rdf:first>
+                <rdf:rest>
+                    <rdf:Description>
+                        <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#AtomList"/>
+                        <rdf:first>
+                            <rdf:Description>
+                                <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#ClassAtom"/>
+                                <swrl:classPredicate rdf:resource="http://www.semanticweb.org/zohraalayani/ontologies/2026/1/coqm#ExternalRisk"/>
+                                <swrl:argument1 rdf:resource="http://www.semanticweb.org/zohraalayani/ontologies/2026/1/coqm#risk"/>
+                            </rdf:Description>
+                        </rdf:first>
+                        <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+                    </rdf:Description>
+                </rdf:rest>
+            </rdf:Description>
+        </swrl:body>
+        <swrl:head>
+            <rdf:Description>
+                <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#AtomList"/>
+                <rdf:first>
+                    <rdf:Description>
+                        <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#BuiltinAtom"/>
+                        <swrl:builtin rdf:resource="http://sqwrl.stanford.edu/ontologies/built-ins/3.4/sqwrl.owl#select"/>
+                        <swrl:arguments rdf:parseType="Collection">
+                            <rdf:Description rdf:about="http://www.semanticweb.org/zohraalayani/ontologies/2026/1/coqm#risk"/>
+                        </swrl:arguments>
+                    </rdf:Description>
+                </rdf:first>
+                <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+            </rdf:Description>
+        </swrl:head>
+    </rdf:Description>
+    <rdf:Description>
+        <swrla:isRuleEnabled rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">true</swrla:isRuleEnabled>
+        <rdfs:comment></rdfs:comment>
+        <rdfs:label>Cq8</rdfs:label>
+        <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#Imp"/>
+        <swrl:body>
+            <rdf:Description>
+                <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#AtomList"/>
+                <rdf:first>
+                    <rdf:Description>
+                        <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#IndividualPropertyAtom"/>
+                        <swrl:propertyPredicate rdf:resource="http://www.semanticweb.org/zohraalayani/ontologies/2026/1/coqm#isMonitoredBy"/>
+                        <swrl:argument1 rdf:resource="http://www.semanticweb.org/zohraalayani/ontologies/2026/1/coqm#Proc_Purchase_Logistics"/>
+                        <swrl:argument2 rdf:resource="http://www.semanticweb.org/zohraalayani/ontologies/2026/1/coqm#indicator"/>
+                    </rdf:Description>
+                </rdf:first>
+                <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+            </rdf:Description>
+        </swrl:body>
+        <swrl:head>
+            <rdf:Description>
+                <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#AtomList"/>
+                <rdf:first>
+                    <rdf:Description>
+                        <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#BuiltinAtom"/>
+                        <swrl:builtin rdf:resource="http://sqwrl.stanford.edu/ontologies/built-ins/3.4/sqwrl.owl#select"/>
+                        <swrl:arguments rdf:parseType="Collection">
+                            <rdf:Description rdf:about="http://www.semanticweb.org/zohraalayani/ontologies/2026/1/coqm#indicator"/>
+                        </swrl:arguments>
+                    </rdf:Description>
+                </rdf:first>
+                <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+            </rdf:Description>
+        </swrl:head>
+    </rdf:Description>
+    <rdf:Description>
+        <swrla:isRuleEnabled rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">true</swrla:isRuleEnabled>
+        <rdfs:comment></rdfs:comment>
+        <rdfs:label>Cq5</rdfs:label>
+        <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#Imp"/>
+        <swrl:body>
+            <rdf:Description>
+                <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#AtomList"/>
+                <rdf:first>
+                    <rdf:Description>
+                        <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#IndividualPropertyAtom"/>
+                        <swrl:propertyPredicate rdf:resource="http://www.semanticweb.org/zohraalayani/ontologies/2026/1/coqm#isMonitoredBy"/>
+                        <swrl:argument1 rdf:resource="http://www.semanticweb.org/zohraalayani/ontologies/2026/1/coqm#Proc_Purchase_Logistics"/>
+                        <swrl:argument2 rdf:resource="http://www.semanticweb.org/zohraalayani/ontologies/2026/1/coqm#indicator"/>
+                    </rdf:Description>
+                </rdf:first>
+                <rdf:rest>
+                    <rdf:Description>
+                        <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#AtomList"/>
+                        <rdf:first>
+                            <rdf:Description>
+                                <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#DatavaluedPropertyAtom"/>
+                                <swrl:propertyPredicate rdf:resource="http://www.semanticweb.org/zohraalayani/ontologies/2026/1/coqm#hasTargetValue"/>
+                                <swrl:argument1 rdf:resource="http://www.semanticweb.org/zohraalayani/ontologies/2026/1/coqm#indicator"/>
+                                <swrl:argument2 rdf:resource="http://www.semanticweb.org/zohraalayani/ontologies/2026/1/coqm#target"/>
+                            </rdf:Description>
+                        </rdf:first>
+                        <rdf:rest>
+                            <rdf:Description>
+                                <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#AtomList"/>
+                                <rdf:first>
+                                    <rdf:Description>
+                                        <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#DatavaluedPropertyAtom"/>
+                                        <swrl:propertyPredicate rdf:resource="http://www.semanticweb.org/zohraalayani/ontologies/2026/1/coqm#hasMeasuredValue"/>
+                                        <swrl:argument1 rdf:resource="http://www.semanticweb.org/zohraalayani/ontologies/2026/1/coqm#indicator"/>
+                                        <swrl:argument2 rdf:resource="http://www.semanticweb.org/zohraalayani/ontologies/2026/1/coqm#measured"/>
+                                    </rdf:Description>
+                                </rdf:first>
+                                <rdf:rest>
+                                    <rdf:Description>
+                                        <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#AtomList"/>
+                                        <rdf:first>
+                                            <rdf:Description>
+                                                <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#DatavaluedPropertyAtom"/>
+                                                <swrl:propertyPredicate rdf:resource="http://www.semanticweb.org/zohraalayani/ontologies/2026/1/coqm#hasUnit"/>
+                                                <swrl:argument1 rdf:resource="http://www.semanticweb.org/zohraalayani/ontologies/2026/1/coqm#indicator"/>
+                                                <swrl:argument2 rdf:resource="http://www.semanticweb.org/zohraalayani/ontologies/2026/1/coqm#unit"/>
+                                            </rdf:Description>
+                                        </rdf:first>
+                                        <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+                                    </rdf:Description>
+                                </rdf:rest>
+                            </rdf:Description>
+                        </rdf:rest>
+                    </rdf:Description>
+                </rdf:rest>
+            </rdf:Description>
+        </swrl:body>
+        <swrl:head>
+            <rdf:Description>
+                <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#AtomList"/>
+                <rdf:first>
+                    <rdf:Description>
+                        <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#BuiltinAtom"/>
+                        <swrl:builtin rdf:resource="http://sqwrl.stanford.edu/ontologies/built-ins/3.4/sqwrl.owl#select"/>
+                        <swrl:arguments rdf:parseType="Collection">
+                            <rdf:Description rdf:about="http://www.semanticweb.org/zohraalayani/ontologies/2026/1/coqm#indicator"/>
+                            <rdf:Description rdf:about="http://www.semanticweb.org/zohraalayani/ontologies/2026/1/coqm#target"/>
+                            <rdf:Description rdf:about="http://www.semanticweb.org/zohraalayani/ontologies/2026/1/coqm#measured"/>
+                            <rdf:Description rdf:about="http://www.semanticweb.org/zohraalayani/ontologies/2026/1/coqm#unit"/>
+                        </swrl:arguments>
+                    </rdf:Description>
+                </rdf:first>
+                <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+            </rdf:Description>
+        </swrl:head>
+    </rdf:Description>
+    <rdf:Description>
+        <swrla:isRuleEnabled rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">true</swrla:isRuleEnabled>
+        <rdfs:comment></rdfs:comment>
+        <rdfs:label>Cq10</rdfs:label>
+        <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#Imp"/>
+        <swrl:body>
+            <rdf:Description>
+                <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#AtomList"/>
+                <rdf:first>
+                    <rdf:Description>
+                        <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#IndividualPropertyAtom"/>
+                        <swrl:propertyPredicate rdf:resource="http://www.semanticweb.org/zohraalayani/ontologies/2026/1/coqm#uses"/>
+                        <swrl:argument1 rdf:resource="http://www.semanticweb.org/zohraalayani/ontologies/2026/1/coqm#Proc_Purchase_Logistics"/>
+                        <swrl:argument2 rdf:resource="http://www.semanticweb.org/zohraalayani/ontologies/2026/1/coqm#knowledge"/>
+                    </rdf:Description>
+                </rdf:first>
+                <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+            </rdf:Description>
+        </swrl:body>
+        <swrl:head>
+            <rdf:Description>
+                <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#AtomList"/>
+                <rdf:first>
+                    <rdf:Description>
+                        <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#BuiltinAtom"/>
+                        <swrl:builtin rdf:resource="http://sqwrl.stanford.edu/ontologies/built-ins/3.4/sqwrl.owl#select"/>
+                        <swrl:arguments rdf:parseType="Collection">
+                            <rdf:Description rdf:about="http://www.semanticweb.org/zohraalayani/ontologies/2026/1/coqm#knowledge"/>
+                        </swrl:arguments>
+                    </rdf:Description>
+                </rdf:first>
+                <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+            </rdf:Description>
+        </swrl:head>
+    </rdf:Description>
+</rdf:RDF>
+
+
+
+<!-- Generated by the OWL API (version 4.5.26.2023-07-17T20:34:13Z) https://github.com/owlcs/owlapi -->
+

@@ -10,13 +10,21 @@ This implementation covers the following steps to achieve our objective, which i
  Our ontology is composed of multiple ontological modules, covering key aspects such as knowledge, performance indicators, objectives, risks, and quality artefacts.
  
 COQM was developed using the Protégé , an open source platform for creating and editing ontologies. Protégé supports multiple ontology languages, including RDF, OWL, and XML, and can be extended with plugins to extend its functionality.
-![image](https://github.com/user-attachments/assets/c657e0cc-2141-4604-9e67-b6045d0e7d07)
+<img width="1280" height="720" alt="vue globale partie 1" src="https://github.com/user-attachments/assets/34e4e90c-e033-4020-abcc-bab333565e8a" />
+<img width="1672" height="941" alt="image" src="https://github.com/user-attachments/assets/659b6e44-f318-4c1f-9cf0-2996c87bfdbe" />
+
 
  
+
+
+
+
+
+
+
 Figure 1: ontology global view
 
-<img width="1280" height="720" alt="vue globale partie 1" src="https://github.com/user-attachments/assets/ec65ba1b-1fd5-4861-b756-33263205749e" />
-<img width="337" height="523" alt="image" src="https://github.com/user-attachments/assets/9c42f5d3-1312-4b67-aaa7-48199fd0267c" />
+
 
 
 
